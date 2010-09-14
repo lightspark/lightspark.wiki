@@ -1,3 +1,1 @@
-This is a forked repository. Have a look at
-            "alexp-sssup's lightspark wiki":/alexp-sssup/lightspark
-            for more information.
+Please see the "lightspark sourceforge wikialexp-sssup's lightspark wiki":http://sourceforge.net/apps/trac/lightspark
