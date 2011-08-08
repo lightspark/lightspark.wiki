@@ -1,4 +1,4 @@
-# Status of Lightspark support for various websites using Flash
+## Support for various websites using Flash
 
 | Site | Status | Launchpad bug report | Other |
 |:-----|--------|----------------------|------:|
