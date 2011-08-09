@@ -1,1 +1,2 @@
 Please see the "lightspark sourceforge wiki":http://sourceforge.net/apps/trac/lightspark
+or go to "the same page but on github":https://github.com/lightspark/lightspark/wiki/Site-Support
