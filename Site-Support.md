@@ -2,9 +2,10 @@
 
 | Site | Status | Launchpad bug report | Other |
 |:-----|--------|----------------------|------:|
-| YouTube| Partially| | Progress bar not seen|
-|Vimeo | No|https://bugs.launchpad.net/lightspark/+bug/817462|Used to work|
+|YouTube|Partially| | Progress bar not seen|
+|Vimeo|No|https://bugs.launchpad.net/lightspark/+bug/817462|Used to work|
 |Grooveshark|Almost|https://bugs.launchpad.net/lightspark/+bug/823340 | A bit laggy|
-|TED | No| https://bugs.launchpad.net/lightspark/+bug/823243||
-|Google maps Streetview| No|https://bugs.launchpad.net/lightspark/+bug/673385||
-|Dailymotion| No|https://bugs.launchpad.net/lightspark/+bug/653579||
+|TED|No| https://bugs.launchpad.net/lightspark/+bug/823243||
+|Google maps Streetview|No|https://bugs.launchpad.net/lightspark/+bug/673385||
+|Dailymotion|No|https://bugs.launchpad.net/lightspark/+bug/653579||
+|BBC News|No| https://bugs.launchpad.net/lightspark/+bug/602805||
