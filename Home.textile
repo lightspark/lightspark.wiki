@@ -1,2 +1,4 @@
 Please see the "lightspark sourceforge wiki":http://sourceforge.net/apps/trac/lightspark
 or go to "Status of Lightspark support for various websites using Flash on github.":https://github.com/lightspark/lightspark/wiki/Site-Support
+
+The logs of our "irc channel":irc://irc.freenode.net/lightspark can be found "here":https://mediaservant.info/irclog
