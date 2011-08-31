@@ -10,3 +10,4 @@
 |Dailymotion|No|https://bugs.launchpad.net/lightspark/+bug/653579||
 |BBC News|No| https://bugs.launchpad.net/lightspark/+bug/602805||
 |SVT Play|No|https://bugs.launchpad.net/lightspark/+bug/653579||
+|Slideshare|No|https://bugs.launchpad.net/lightspark/+bug/730555||
