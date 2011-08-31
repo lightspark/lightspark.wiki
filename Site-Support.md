@@ -1,6 +1,6 @@
 ## Support for various websites using Flash
 
-| **Site** | **Status** | **Launchpad** **bug** **report **| **Other** |
+| **Site** | **Status** | **Launchpad** **bug** **report** | **Other** |
 |:-----|--------|----------------------|------:|
 |YouTube|Partially| | Progress bar not seen|
 |Vimeo|No|https://bugs.launchpad.net/lightspark/+bug/817462|Used to work|
