@@ -107,6 +107,7 @@ args An array of pointers to ASObject. Those are the arguments of the function
 argslen The length of the array.
 Lightspark employs reference counting to determine when to destroy objects. Arguments are decRefed (their reference count is decreased by one) automatically at the end of each function. This means that the method is expected to incRef them if they are supposed to survive (for example if one of the arguments is stored inside the object or it's returned like in the code above)
 ### References
-* ActionScript 3 reference: http://www.adobe.com/livedocs/flash/9.0/ActionScriptLangRefV3/
 * AVM2 opcodes reference: http://www.adobe.com/devnet/actionscript/articles/avm2overview.pdf
 * SWF version 10 reference: http://www.adobe.com/devnet/swf/
+* ECMA script version 3 reference (basic specification for scrpting): http://www.ecma-international.org/publications/files/ECMA-ST-ARCH/ECMA-262,%203rd%20edition,%20December%201999.pdf
+* ActionScript 3 reference (flash's extensions to ECMA3): http://www.adobe.com/livedocs/flash/9.0/ActionScriptLangRefV3/
