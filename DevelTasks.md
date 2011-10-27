@@ -5,7 +5,7 @@ LOG_NO_INFO is now renamed to LOG_INFO to fit it's common usage more closely. It
 
 * Refactor/clean up shader loading, clean up text file reader (some legacy C code) used by shader loader.
 
-* DONE Make the Tamarin test suite run with LS to have a much broader coverage than with the current tests
+* **DONE** Make the Tamarin test suite run with LS to have a much broader coverage than with the current tests
 
 * Implement the Gnash fallback for the standalone player:  
 Seeing as the current code for the standalone player uses XEmbed anyway, we should be able to implement the gnash fallback in the standalone player, just as we do now for the plugin.
