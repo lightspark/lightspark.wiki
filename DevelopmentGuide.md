@@ -38,15 +38,18 @@ npn_gate.cpp and npp_gate.cpp contain the glue for using NPAPI functions.
 
     class Shape: public DisplayObject
     {
-    public:
+    private:
         Shape(){}
         static void sinit(Class_base* c);
         static void buildTraits(ASObject* o);
         ASFUNCTION(_constructor);
+        ASFUNCTION(someMethod);
+        ASPROPERTY_GETTER(number_t, someGettableProperty);
+        ASPROPERTY_GETTER_SETTER(_NR<ASObject>, someGetSetProperty);
         ...
     };
 
-Builtin classes provided by ActionScript must be implemented in the source file corresponding to the namespace of the class: scripting/flashdisplay.cpp for flash.display.Shape class for example. Classes in the toplevel namespace are implemented in scripting/toplevel.cpp.
+Builtin classes provided by ActionScript must be implemented in the source file corresponding to the namespace of the class: scripting/flash/display/flashdisplay.cpp for flash.display.Shape class for example. Classes in the toplevel namespace are implemented in scripting/toplevel/toplevel.cpp.
 
     class Shape: public DisplayObject
 
@@ -59,12 +62,11 @@ Each C++ class must have a valid constructor with no argument. Other constructor
     static void sinit(Class_base* c)
     {
         c->setConstructor(Class<IFunction>::getFunction(_constructor));
-        c->super=Class<DisplayObjectContainer>::getClass();
-        c->max_level=c->super->max_level+1;
-        c->setGetterByQName("graphics","",Class<IFunction>::getFunction(_getGraphics),true);
+        c->setSuper(Class<DisplayObjectContainer>::getRef());
+        c->setDeclaredMethodByQName("someMethod","",Class<IFunction>::getFunction(someMethod),NORMAL_METHOD,true);
     }
 
-This functions must be present in every class. It must create class properties for the ActionScript class. The method also must correctly set the super class and the level (depth in the inheritance tree). Each method (including getters and setters) must be added to the class, even non-static ones. Non static methods that are added to the class are considered borrowed. This is an optimization, as every instance of a class have the same methods is a waste of time to create all the function objects at instance construction time. When using set{Method,Getter,Setter}ByQName the fourth parameter tells if the method is borrowed or not.
+This functions must be present in every class. It must create class properties for the ActionScript class. The method also must correctly set the super class. Each method (including getters and setters) must be added to the class, even non-static ones. Non static methods that are added to the class are considered borrowed. This is an optimization, as every instance of a class have the same methods is a waste of time to create all the function objects at instance construction time. When using setDeclaredMethodByQName the fifth parameter tells if the method is borrowed or not.
 
     static void buildTraits(ASObject* o);
 This function has a similar purpose to sinit but is intended to create instance properties.
@@ -79,7 +81,7 @@ in scripting/abc.cpp
     void ABCVm::registerClasses()
     {
         ...
-        builtin->setVariableByQName("Shape","",Class<Shape>::getClass());
+        builtin->setVariableByQName("Shape","",Class<Shape>::getRef());
         ...
     }
 
@@ -87,25 +89,48 @@ Last but not least the new shiny class must be added to the global namespace in 
 
 #### Anatomy of a AS3 function
 
+    /* declare Foo.bar(n:Number, i:Integer = 1, o:Object = null) */
     ASFUNCTIONBODY(Foo,bar)
     {
-        Foo* th=Class<Foo>::cast(obj);
-        ASObject* ret=NULL;
-        if(argslen>=1)
-        {
-                ret=args[0];
-                ret->incRef();
-        }
+        Foo* th=obj->as<Foo>()
+        number_t n;
+        int32_t i;
+        _NR<ASObject> o;
+        ARGS_UNPACK (n) (i,1) (o,_MNR(new Null));
+        if(n > i)
+            return abstract_b(true);
         else
-                ret=new Undefined;
-        return ret;
+        {
+            o->incRef();
+            return o.getPtr();
+        }
     }
 This function implements the Foo::bar method. Hidden in the ASFUNCTIOBODY macro there is a signature with three parameters:
 
 obj It's the equivalent of the this pointer for C++ methods. It's a pointer to the object instance this method works on.
 args An array of pointers to ASObject. Those are the arguments of the function
-argslen The length of the array.
-Lightspark employs reference counting to determine when to destroy objects. Arguments are decRefed (their reference count is decreased by one) automatically at the end of each function. This means that the method is expected to incRef them if they are supposed to survive (for example if one of the arguments is stored inside the object or it's returned like in the code above)
+argslen The length of the array. Use the ARGS_UNPACK macro where possible to take care of argument handling. It also handles implicit type conversion and throws the right errors if necessary.
+It unpacks the arguments into the given types. The second parameter gives the default values.
+It uses the following mapping between AS types and C++ types:
+    number_t <-> Number
+    int <-> int32_t
+    uint <-> uint32_t
+    bool <-> Boolean
+    tiny_string <-> String
+    _NR<SomeClass> <-> SomeClass (e.g. ASObject, Array, DisplayObject, etc.)
+
+The function needs to return a pointer to an ASObject\*. If you use objects passed in as parameters,
+they have to be incRef()'ed first, because all parameters are decRef() after the function returns.
+If you want to return a primitive type, use conversion functions:
+    ASObject* abstract_b(bool)
+    ASObject* abstract_i(int32_t)
+    ASObject* abstract_ui(uint32_t)
+    ASObject* abstract_d(number_t)
+
+You can also create new objects as the would be created by the AS3 expression (o = new SomeClass())
+through
+    ASObject* o = Class<SomeClass>::getInstanceS().
+
 ### References
 * AVM2 opcodes reference: http://www.adobe.com/devnet/actionscript/articles/avm2overview.pdf
 * SWF version 10 reference: http://www.adobe.com/devnet/swf/
