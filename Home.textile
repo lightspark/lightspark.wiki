@@ -2,4 +2,4 @@
 
 The logs of our "irc channel":irc://irc.freenode.net/lightspark can be found "here":https://mediaservant.info/irclog
 
-"Continuous integration setup": http://mediaservant.info/jenkins/job/Lightspark/
+"Continuous integration setup":http://mediaservant.info/jenkins/job/Lightspark/
