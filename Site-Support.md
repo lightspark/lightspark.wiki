@@ -10,4 +10,4 @@
 |Dailymotion|Partially|https://bugs.launchpad.net/lightspark/+bug/653579|Most of the videos play, UI not showing properly, hangs occasionally|
 |BBC News|No| https://bugs.launchpad.net/lightspark/+bug/602805||
 |SVT Play|No|https://bugs.launchpad.net/lightspark/+bug/653579||
-|Slideshare|No|https://bugs.launchpad.net/lightspark/+bug/730555||
+|Slideshare|No|https://bugs.launchpad.net/lightspark/+bug/730555|moved on to html5|
