@@ -132,7 +132,7 @@ through
     ASObject* o = Class<SomeClass>::getInstanceS().
 
 ### References
-* AVM2 opcodes reference: http://www.adobe.com/devnet/actionscript/articles/avm2overview.pdf
+* AVM2 opcodes reference: http://www.adobe.com/content/dam/Adobe/en/devnet/actionscript/articles/avm2overview.pdf
 * SWF version 10 reference: http://www.adobe.com/devnet/swf/
 * ECMA script version 3 reference (basic specification for scrpting): http://www.ecma-international.org/publications/files/ECMA-ST-ARCH/ECMA-262,%203rd%20edition,%20December%201999.pdf
 * ActionScript 3 reference (flash's extensions to ECMA3): http://www.adobe.com/livedocs/flash/9.0/ActionScriptLangRefV3/
