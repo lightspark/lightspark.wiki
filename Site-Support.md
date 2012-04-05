@@ -3,11 +3,11 @@
 | **Site** | **Status** | **Launchpad** **bug** **report** | **Other** |
 |:-----|--------|----------------------|------:|
 |YouTube|Partially| ||
-|Vimeo|No|https://bugs.launchpad.net/lightspark/+bug/817462|Used to work|
-|Grooveshark|Almost|https://bugs.launchpad.net/lightspark/+bug/823340 | A bit laggy|
-|TED|No| https://bugs.launchpad.net/lightspark/+bug/823243||
-|Google maps Streetview|Partially|https://bugs.launchpad.net/lightspark/+bug/673385||
-|Dailymotion|No|https://bugs.launchpad.net/lightspark/+bug/653579|Used to work|
-|BBC News|No| https://bugs.launchpad.net/lightspark/+bug/602805||
-|SVT Play|No|https://bugs.launchpad.net/lightspark/+bug/653579||
-|Slideshare|No|https://bugs.launchpad.net/lightspark/+bug/730555|moved on to html5|
+|Vimeo|No|[817462](https://bugs.launchpad.net/lightspark/+bug/817462)|Used to work|
+|Grooveshark|Almost|[823340](https://bugs.launchpad.net/lightspark/+bug/823340)| A bit laggy|
+|TED|No|[823243](https://bugs.launchpad.net/lightspark/+bug/823243)||
+|Google maps Streetview|Partially|[673385](https://bugs.launchpad.net/lightspark/+bug/673385)||
+|Dailymotion|No|[653579](https://bugs.launchpad.net/lightspark/+bug/653579)|Used to work|
+|BBC News|No|[602805](https://bugs.launchpad.net/lightspark/+bug/602805)||
+|SVT Play|No|[653579](https://bugs.launchpad.net/lightspark/+bug/653579)||
+|Slideshare|No|[730555](https://bugs.launchpad.net/lightspark/+bug/730555)|moved on to html5|
