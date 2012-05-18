@@ -1,4 +1,4 @@
-We are sorry for any problem you found in Lightspark. We are doing our best to do things properly, but the things to do are many, the time is limited, and we are far for perfect :-)
+We are sorry for any problem you found in Lightspark. We are doing our best to do things properly, but the things to do are many, the time is limited, and we are far from perfect :-)
 
 Anyway, we ask you kindly to take a few minutes to report a bug for issues you find, please follow these few guidelines to help us in tackling the problem:
 
