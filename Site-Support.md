@@ -8,7 +8,7 @@
 |TED|No|[823243](https://bugs.launchpad.net/lightspark/+bug/823243)||
 |Google maps Streetview|Partially|[673385](https://bugs.launchpad.net/lightspark/+bug/673385)||
 |Dailymotion|Partially|[653579](https://bugs.launchpad.net/lightspark/+bug/653579)|UI partly broken|
-|BBC News|Yes|[602805](https://bugs.launchpad.net/lightspark/+bug/602805)||
+|BBC News|Yes|[602805](https://bugs.launchpad.net/lightspark/+bug/602805)|install adblocker on your browser|
 |SVT Play|Yes|[653579](https://bugs.launchpad.net/lightspark/+bug/653579)||
 |Slideshare|No|[730555](https://bugs.launchpad.net/lightspark/+bug/730555)|moved on to html5|
 |Videolectures|Yes||
