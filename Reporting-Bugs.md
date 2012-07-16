@@ -20,7 +20,7 @@ First of all a bit of terminology:
 
 We are especially interested in **Crash** events, since they should really not happen. But please report all kind of problems.
 # How?
-There is a minimal amount of information that is critical for us to track down the issue
+This is a minimal amount of information that is critical for us to track down the issue
 
 1. Public URL of the web site causing the problem. Flash application available only after login or only in specific countries are more difficult to debug.
 
@@ -29,3 +29,5 @@ There is a minimal amount of information that is critical for us to track down t
 3. The distribution and architecture you are using
 
 4. The graphics card and driver you are using, especially if reporting a graphics glitch
+
+5. [A backtrace listing](How-to-get-a-backtrace), if reporting a **crash**.
