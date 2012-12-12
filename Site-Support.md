@@ -12,3 +12,5 @@
 |SVT Play|Yes|[653579](https://bugs.launchpad.net/lightspark/+bug/653579)||
 |Slideshare|No|[730555](https://bugs.launchpad.net/lightspark/+bug/730555)|moved on to html5|
 |Videolectures|Yes||
+|[Panoramio Look Around](http://nv0.panoramio.com/navigate.php?id=24032665)|Yes|[622346](https://bugs.launchpad.net/lightspark/+bug/622346)|flickers, graphical glitches|
+|[CNN News](http://edition.cnn.com/video)|Partially||Slow, controls missing|
