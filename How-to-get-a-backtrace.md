@@ -1,6 +1,8 @@
 After a crash the most critical piece of information to get is the stack backtrace that shows the call sequence that leads to the issue. First of all make sure you have lightspark's debug symbols installed, either by compiling from source or installing the appropriate debug package for your distribution.
 
-In Firefox 4 and newer you need to temporarily disable out-of-process-plugin execution:
+## Firefox
+
+You need to temporarily disable out-of-process-plugin execution:
 * Open a new tab in firefox
 * type about:config in the address bar
 * If asked confirm that you know what you are doing
@@ -8,7 +10,7 @@ In Firefox 4 and newer you need to temporarily disable out-of-process-plugin exe
 * Double click in the resulting line to toggle the value from true to false
 * Restart firefox
 
-## Starting firefox in debugger
+### Starting firefox in debugger
 
 Now start firefox from the terminal with the -g option
 
@@ -19,3 +21,13 @@ or run firefox inside a gdb session
 `gdb --args firefox`
 
 and type `run` and the prompt. When a crash happens the gdb prompt will be available on the terminal. Type `bt` and post all the output as a bug report on launchpad or pastebin it if it's relevant in a IRC discussion.
+
+## Chrome and Chromium
+
+There is no need to disable out-of-process-plugin because Chromium can launch the plugin process inside gdb.
+
+Close all browser windows and restart chromium with
+
+`chromium --plugin-launcher='xterm -e gdb --args'`
+
+Type `run` when the prompt appears, and then `bt` when gdb stop after a crash.
