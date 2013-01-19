@@ -6,4 +6,4 @@ The logs of our "irc channel":irc://irc.freenode.net/lightspark can be found "he
 
 "Tips on reporting bugs":https://github.com/lightspark/lightspark/wiki/Reporting-Bugs
 
-"Tools for debugging why Lightspark doesn't play an SWF":Debugging-tools
+"Tools for debugging why Lightspark doesn't play an SWF":https://github.com/lightspark/lightspark/wiki/Debugging-tools
