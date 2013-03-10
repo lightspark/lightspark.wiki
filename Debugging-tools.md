@@ -44,6 +44,14 @@ mkdir outputdir
 avmshell $TAMARIN_PATH/utils/abcdis.abc -- -api input.swf outputdir
 ```
 
+## Debug output function ##
+
+Useful for inspecting objects' states in gdb.
+
+```variables_map::dumpVariables()``` prints variables. Example usage in gdb: ```p obj->Variables.dumpVariables()``` where obj is an ASObject.
+
+```DisplayObjectContainer::dumpDisplayList()``` prints display list starting from the given object. For example, set a breakpoint in ```RootMovieClip::initFrame()``` and do ```p dumpDisplayList(0)``` there.
+
 ## Related pages ##
 
 [How to get a backtrace](How-to-get-a-backtrace)
