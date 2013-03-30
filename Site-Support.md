@@ -11,7 +11,7 @@
 |[BBC News](http://www.bbc.co.uk/news/)|Yes|[602805](https://bugs.launchpad.net/lightspark/+bug/602805)|install adblocker on your browser|
 |SVT Play|Yes|[653579](https://bugs.launchpad.net/lightspark/+bug/653579)||
 |Slideshare|No|[730555](https://bugs.launchpad.net/lightspark/+bug/730555)|moved on to html5|
-|[Soundcloud](http://soundcloud.com/)|Yes||
+|[Soundcloud](http://soundcloud.com/)|Partially||
 |[Videolectures](http://videolectures.net/)|Yes||
 |[Panoramio Look Around](http://nv0.panoramio.com/navigate.php?id=24032665)|Yes|[622346](https://bugs.launchpad.net/lightspark/+bug/622346)|flickers, graphical glitches|
 |[CNN News](http://edition.cnn.com/video)|Partially||Slow, controls missing|
