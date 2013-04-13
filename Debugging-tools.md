@@ -7,7 +7,7 @@ This page lists some useful tools and hints for understanding why an SWF file is
 ### Standalone ###
 
 ```
-lightspark -l 4 file.swf >& log
+lightspark -l 4 file.swf > log 2>&1
 ```
 
 ### Plugin ###
