@@ -15,7 +15,7 @@ lightspark -l 4 file.swf > log 2>&1
 Close all Firefox windows first.
 
 ```
-LIGHTSPARK_PLUGIN_LOGLEVEL=4 firefox http://www.youtube.com >& log
+LIGHTSPARK_PLUGIN_LOGLEVEL=4 firefox http://www.youtube.com > log 2>&1
 ```
 
 ## Logging in the Adobe player ##
