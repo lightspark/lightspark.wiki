@@ -6,7 +6,7 @@ This page lists some useful tools and hints for understanding why an SWF file is
 
 ### Standalone ###
 
-```
+```bash
 lightspark -l 4 file.swf > log 2>&1
 ```
 
@@ -14,7 +14,7 @@ lightspark -l 4 file.swf > log 2>&1
 
 Close all Firefox windows first.
 
-```
+```bash
 LIGHTSPARK_PLUGIN_LOGLEVEL=4 firefox http://www.youtube.com > log 2>&1
 ```
 
@@ -39,7 +39,7 @@ More options are listed at http://jpauclair.net/2010/02/10/mmcfg-treasure/
 
 Usage:
 
-```
+```bash
 mkdir outputdir
 avmshell $TAMARIN_PATH/utils/abcdis.abc -- -api input.swf outputdir
 ```
