@@ -9,14 +9,23 @@ Unfortunately there isn't much documentation available besides the comments and 
 
 ### Source Code Structure
 * backends - Contains code for interaction with the system: graphics, sound, networking and so on
+   
    decoder.{h,cpp} handles compressed video and audio decoding using FFMpeg
+
    extscriptobject.{h,cpp} contains classes used to communicate between ActionScript? and the external host (e.g.: web browser using NPAPI) via the ExternalInterface? AS3 class. These classes are specialized by classes dependent on the external host (see plugin/npscriptobject.{h,cpp})
+
    geometry.{h,cpp} handles conversion from shape data stored inside SWF to internal data format
+
    graphics.{h,cpp} handled rendering of content to GL textures
+
    input.{h,cpp]} input handling
+
    netutils.{h,cpp} Code to handle downloading of data from the net using libCURL (when running in plugin mode lightspark uses the browser infrastructure to download data. See plugin/plugin.{h,cpp}
+
    rendering.{h,cpp} blits all the content textures together to generate the final image
+
    security.{h,cpp} contains code for handling and consulting cross domain policy files and deciding whether access to a given resource should be allowed, depending on the information found in those policy files.
+
    urlutils.{h,cpp} contains code for parsing and creating URLs.
 * conf - CMake helpers to find some libraries in a (hopefully) cross platform way
 * debian - Debian packaging configuration
