@@ -17,3 +17,7 @@
 |[Videolectures](http://videolectures.net/)|Yes|No|||
 |[Vimeo](https://vimeo.com/)|No|Yes|[817462](https://bugs.launchpad.net/lightspark/+bug/817462)|Used to work|
 |[YouTube](https://www.youtube.com/)|Partially|Yes|||
+
+See also:
+* http://sourceforge.net/apps/trac/lightspark/wiki/WorkingSiteList
+* http://lightspark.sourceforge.net/appdb/
