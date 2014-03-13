@@ -6,7 +6,7 @@
 |[Vimeo](https://vimeo.com/)|No|Yes|[817462](https://bugs.launchpad.net/lightspark/+bug/817462)|Used to work|
 |[Grooveshark](http://grooveshark.com/)|Almost|[Yes](http://html5.grooveshark.com/)|[823340](https://bugs.launchpad.net/lightspark/+bug/823340)|A bit laggy|
 |[TED](https://www.ted.com/)|No|Yes|[823243](https://bugs.launchpad.net/lightspark/+bug/823243)||
-|[Google maps Streetview](https://maps.google.com/)|Partially|No|[673385](https://bugs.launchpad.net/lightspark/+bug/673385)||
+|[Google maps Streetview](https://maps.google.com/)|Partially|[Yes](http://www.instantstreetview.com/)|[673385](https://bugs.launchpad.net/lightspark/+bug/673385)||
 |[Dailymotion](http://www.dailymotion.com/)|No|Yes|[653579](https://bugs.launchpad.net/lightspark/+bug/653579)|Used to work|
 |[BBC News](http://www.bbc.co.uk/news/)|Yes|No|[602805](https://bugs.launchpad.net/lightspark/+bug/602805)|install adblocker on your browser|
 |[SVT Play](http://www.svtplay.se/)|Yes|No|[653579](https://bugs.launchpad.net/lightspark/+bug/653579)||
