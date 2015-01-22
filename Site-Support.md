@@ -19,6 +19,7 @@
 |[YouTube](https://www.youtube.com/)|Partially|Yes|||
 |[Facebook](https://facebook.com)|No|No|||
 |[github](https://github.com)|No|No|||
+|[gradpoint](http://www.gradpoint.com)|Yes|?|||
 
 See also:
 * http://sourceforge.net/apps/trac/lightspark/wiki/WorkingSiteList
