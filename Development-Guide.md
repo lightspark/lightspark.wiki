@@ -2,7 +2,7 @@
 Unfortunately there isn't much documentation available besides the comments and doxygen docs. The following describes a way that I have gotten into hacking on lightspark. This list does not need to be followed strictly, its purpose is to help out people that are interested in joining development but don't know where and how to start.
 
 * Read over a couple of functions in scripting/toplevel/toplevel.cpp and make sure you look up each of the class declarations.
-* Pick some simple unimplemented functions in scripting/toplevel/toplevel.cpp referring back to the AS reference
+* Pick some simple unimplemented functions in scripting/toplevel/toplevel.cpp referring back to the Action Script (AS) reference: http://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/
 * Keep reading and coding, you will eventually start getting used to the internal structures and flow of lightspark.
 * Do not be shy to ask any questions about the code.
 * Have fun! Once you get familiar with how toplevel is implemented, you can choose to keep implementing unimplemented functions, or follow what you're interested in.
