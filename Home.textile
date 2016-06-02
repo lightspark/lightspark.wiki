@@ -1,3 +1,7 @@
+"Status of Lightspark support for various websites using Flash":https://github.com/lightspark/lightspark/wiki/Site-Support
+
+The logs of our "irc channel":irc://irc.freenode.net/lightspark can be found "here":https://mediaservant.info/irclog
+
 "Continuous integration setup":http://mediaservant.info/jenkins/job/Lightspark/
 
 "Tips on reporting bugs":https://github.com/lightspark/lightspark/wiki/Reporting-Bugs
