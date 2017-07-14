@@ -3,9 +3,8 @@ We are sorry for any problem you found in Lightspark. We are doing our best to d
 Anyway, we ask you kindly to take a few minutes to report a bug for issues you find, please follow these few guidelines to help us in tackling the problem:
 
 # Where?
-On [Launchpad](https://bugs.launchpad.net/lightspark)
+[here](https://github.com/lightspark/lightspark/issues)
 
-We also have an issue tracker on Github, which is only intended for internal issue tracking, please do not report bugs on Github, but only on the [Launchpad](https://bugs.launchpad.net/lightspark) bug tracker.
 # What?
 First of all a bit of terminology:
 
