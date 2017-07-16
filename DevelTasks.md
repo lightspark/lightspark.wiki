@@ -1,16 +1,11 @@
-Development tasks for potential new contributors, that require very little or no familiarity with the Flash world.
+# Main (big) tasks for version 1.0
 
-# TextField support
-
-* Write a test case for the TextField class [Easy]
-* Add proper support for drawing textfield, including border and background (currently only text itself is shown) [Intermediate]
-* Implement its methods [Easy/Intermediate]
-
-# YouTube glitches
-
-* Fix display of thumbnail shown when overing the time bar [Intermediate]
-* Fix black on black text display [Easy]
-* Support seeking [Intermediate]
+* fix all tests currently failing in Tamarin test suite (see tests/make_tamarin for instructions)  
+We currently have 99% test coverage (94129 successful and 334 failed)
+* implement missing classes/methods/properties (see tools/pygil for generating a list of missing stuff)  
+We currently have ~57% of classes/methods/properties implemented
+* implement all stuff marked as "NOT_IMPLEMENTED" 
+* get performance comparable to Adobe player...
 
 # Improve support of Adobe samples
 http://www.adobe.com/devnet/actionscript/samples.html
@@ -34,11 +29,6 @@ http://www.adobe.com/devnet/actionscript/samples/drawing_3.html
 * Fix TextField display
 
 # General
-
-* Clean up logging:  
-LOG_NO_INFO is now renamed to LOG_INFO to fit it's common usage more closely. It is also of lower priority than LOG_ERROR. We could still look at alternatives such as glib's log API, or see if Boost has logging facilities. Boost would be preferable so we don't rely on both utility libs.
-
-* Refactor/clean up shader loading, clean up text file reader (some legacy C code) used by shader loader.
 
 * Implement the Gnash fallback for the standalone player:  
 Seeing as the current code for the standalone player uses XEmbed anyway, we should be able to implement the gnash fallback in the standalone player, just as we do now for the plugin.
