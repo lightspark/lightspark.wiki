@@ -2,8 +2,8 @@
 
 | **Site** | **Status** | **HTML5** | **Launchpad bug report** | **Other** |
 |:---------|------------|-----------|--------------------------|----------:|
-|[BBC News](http://www.bbc.co.uk/news/)|Yes|No|[602805](https://bugs.launchpad.net/lightspark/+bug/602805)|install adblocker on your browser|
-|[CNN News](http://edition.cnn.com/video)|Partially|No||Slow, controls missing|
+|[BBC News](http://www.bbc.co.uk/news/)|Yes|Yes|[602805](https://bugs.launchpad.net/lightspark/+bug/602805)|install adblocker on your browser|
+|[CNN News](http://edition.cnn.com/video)|Partially|No||Slow, Lightspark 0.8.0|
 |[DAF.fm](http://daf.fm)|No|No|[1187082](https://bugs.launchpad.net/lightspark/+bug/1187082)|Type mismatch in EventDispatcher::removeEventListener|
 |[Dailymotion](http://www.dailymotion.com/)|No|Yes|[653579](https://bugs.launchpad.net/lightspark/+bug/653579)|Used to work|
 |[Google maps Streetview](https://maps.google.com/)|Partially|[Yes](http://www.instantstreetview.com/)|[673385](https://bugs.launchpad.net/lightspark/+bug/673385)||
@@ -14,13 +14,14 @@
 |[Soundcloud](http://soundcloud.com/)|Partially|?|||
 |[SVT Play](http://www.svtplay.se/)|Yes|No|[653579](https://bugs.launchpad.net/lightspark/+bug/653579)||
 |[TED](https://www.ted.com/)|No|Yes|[823243](https://bugs.launchpad.net/lightspark/+bug/823243)||
-|[Videolectures](http://videolectures.net/)|Yes|No|||
+|[Videolectures](http://videolectures.net/)|No|No|||
 |[Vimeo](https://vimeo.com/)|No|Yes|[817462](https://bugs.launchpad.net/lightspark/+bug/817462)|Used to work|
 |[YouTube](https://www.youtube.com/)|Partially|Yes|||
 |[Facebook](https://facebook.com)|No|No|||
 |[github](https://github.com)|No|No|||
 |[gradpoint](http://www.gradpoint.com)|Yes|?|||
-
+|[newgrounds.com](http://www.newgrounds.com/)|Partially|?||Lightspark 0.8.0 plays games but not movies|
+|[veoh.com](http://www.veoh.com/)|No|?||See github ticket #302, tested on Lightspark 0.8.0|
 See also:
 * http://sourceforge.net/apps/trac/lightspark/wiki/WorkingSiteList
 * http://lightspark.sourceforge.net/appdb/
