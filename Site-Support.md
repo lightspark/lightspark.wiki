@@ -22,6 +22,7 @@
 |[gradpoint](http://www.gradpoint.com)|Yes|?|||
 |[newgrounds.com](http://www.newgrounds.com/)|Partially|?||Lightspark 0.8.0 plays games but not movies|
 |[veoh.com](http://www.veoh.com/)|No|?||See github ticket #302, tested on Lightspark 0.8.0|
+
 See also:
 * http://sourceforge.net/apps/trac/lightspark/wiki/WorkingSiteList
 * http://lightspark.sourceforge.net/appdb/
