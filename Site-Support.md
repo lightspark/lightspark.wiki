@@ -21,12 +21,12 @@
 |[github](https://github.com)|No|No|||
 |[gradpoint](http://www.gradpoint.com)|Yes|?|||
 |[newgrounds.com](http://www.newgrounds.com/)|Partially|?||Lightspark 0.8.0 plays games but not movies|
-|[veoh.com](http://www.veoh.com/)|No|?|https://github.com/lightspark/lightspark/issues/302|See github ticket #302, tested on Lightspark 0.8.0|
+|[veoh.com](http://www.veoh.com/)|No|?|[#302](https://github.com/lightspark/lightspark/issues/302)|See github ticket #302, tested on Lightspark 0.8.0|
 |[miniclip.com](https://www.miniclip.com/games/en/)|No|?||Unable to play any games. Either crash or freezes, Lightspark 0.8.0|
 |[flashgames247.com](https://www.flashgames247.com)|Partially|?||Some games work, some do not. Tested on Lightspark 0.8.0|
 |[armorgames.com](http://armorgames.com/)|Partially|?||Some games work, some do not. Tested on Lightspark 0.8.0|
 |[addictinggames.com](http://www.addictinggames.com/)|No|?||Tells you to update your Flash. Tested on Lightspark 0.8.0|
-|[crazymonkeygames.com](http://www.crazymonkeygames.com/)|No|?|https://github.com/lightspark/lightspark/issues/303|See github ticket #303. Games either crash or freeze.Tested on Lightspark 0.8.0|
+|[crazymonkeygames.com](http://www.crazymonkeygames.com/)|No|?|[#303](https://github.com/lightspark/lightspark/issues/303)|See github ticket #303. Games either crash or freeze.Tested on Lightspark 0.8.0|
 |[Channel4.com](http://www.channel4.com/)|No|?||Unable to play any videos, videos freeze. Tested on Lightspark 0.8.0|
 |[freeonlinegames.com](http://www.freeonlinegames.com/)|Partially|?||Some games work, some do not. Tested on Lightspark 0.8.0|
 |[Twitch](https://www.twitch.tv/)|?|Yes||moved on to html5|
