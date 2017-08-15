@@ -30,6 +30,7 @@
 |[Channel4.com](http://www.channel4.com/)|No|?||Unable to play any videos, videos freeze. Tested on Lightspark 0.8.0|
 |[freeonlinegames.com](http://www.freeonlinegames.com/)|Partially|?||Some games work, some do not. Tested on Lightspark 0.8.0|
 |[Twitch](https://www.twitch.tv/)|?|Yes||moved on to html5|
+|[Speedtest.net](http://www.speedtest.net/)|No|?|[#305](https://github.com/lightspark/lightspark/issues/305)|See github ticket #305. It is possible loading the test but it has many glitches and it is unusable, then it crashes. Tested on Lightspark 0.8.0|
 See also:
 * http://sourceforge.net/apps/trac/lightspark/wiki/WorkingSiteList
 * http://lightspark.sourceforge.net/appdb/
