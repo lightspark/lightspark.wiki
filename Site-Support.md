@@ -32,7 +32,7 @@
 |[Twitch](https://www.twitch.tv/)|?|Yes||moved on to html5|
 |[Speedtest.net](http://www.speedtest.net/)|No|?|[#305](https://github.com/lightspark/lightspark/issues/305)|See github ticket #305. It is possible loading the test but it has many glitches and it is unusable, then it crashes. Tested on Lightspark 0.8.0|
 |[VK](https://vk.com/)|?|Yes||moved on to html5|
-|[CNBC](https://www.cnbc.com/world/?region=world)|Yes|Yes||videos are played without issues. Requires to disable adblock. Html5 player is also available. Tested on Lightspark 0.8.0|
+|[CNBC](https://www.cnbc.com/world/?region=world)|Yes|Yes||Videos are played without issues. Requires to disable adblock. Html5 player is also available. Tested on Lightspark 0.8.0|
 See also:
 * http://sourceforge.net/apps/trac/lightspark/wiki/WorkingSiteList
 * http://lightspark.sourceforge.net/appdb/
