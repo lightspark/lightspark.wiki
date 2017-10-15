@@ -34,7 +34,7 @@
 |[VK](https://vk.com/)|?|Yes||moved on to html5|
 |[CNBC](https://www.cnbc.com/world/?region=world)|Yes|Yes||Videos are played without issues. Requires to disable adblock. Html5 player is also available. Tested on Lightspark 0.8.0|
 |[CBS](http://www.cbs.com/)|No|?|[#306](https://github.com/lightspark/lightspark/issues/306)|See github ticket #306. No videos playable. Tested on Lightspak 0.8.0|
-|[Amazon Music](https://music.amazon.com)|Yes|?||needs special user agent, see github ticket #309|
+|[Amazon Music](https://music.amazon.com)|Yes|?|[#309](https://github.com/lightspark/lightspark/issues/309)|needs special user agent, see github ticket #309|
 See also:
 * http://sourceforge.net/apps/trac/lightspark/wiki/WorkingSiteList
 * http://lightspark.sourceforge.net/appdb/
