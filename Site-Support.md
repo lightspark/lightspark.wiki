@@ -30,7 +30,7 @@
 |[Channel4.com](http://www.channel4.com/)|No|?||Unable to play any videos, videos freeze. Tested on Lightspark 0.8.0|
 |[freeonlinegames.com](http://www.freeonlinegames.com/)|Partially|?||Some games work, some do not. Tested on Lightspark 0.8.0|
 |[Twitch](https://www.twitch.tv/)|?|Yes||moved on to html5|
-|[Speedtest.net](http://www.speedtest.net/)|No|?|[#305](https://github.com/lightspark/lightspark/issues/305)|See github ticket #305. It is possible loading the test but it has many glitches and it is unusable, then it crashes. Tested on Lightspark 0.8.0|
+|[Speedtest.net](http://www.speedtest.net/)|No|Yes|[#305](https://github.com/lightspark/lightspark/issues/305)|See github ticket #305. It is possible loading the test but it has many glitches and it is unusable, then it crashes. Tested on Lightspark 0.8.0|
 |[VK](https://vk.com/)|?|Yes||moved on to html5|
 |[CNBC](https://www.cnbc.com/world/?region=world)|Yes|Yes||Videos are played without issues. Requires to disable adblock. Html5 player is also available. Tested on Lightspark 0.8.0|
 |[CBS](http://www.cbs.com/)|No|?|[#306](https://github.com/lightspark/lightspark/issues/306)|See github ticket #306. No videos playable. Tested on Lightspak 0.8.0|
