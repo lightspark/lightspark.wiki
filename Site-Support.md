@@ -8,8 +8,8 @@
 |[Dailymotion](http://www.dailymotion.com/)|No|Yes|[653579](https://bugs.launchpad.net/lightspark/+bug/653579)|Used to work|
 |[Google maps Streetview](https://maps.google.com/)|Partially|[Yes](http://www.instantstreetview.com/)|[673385](https://bugs.launchpad.net/lightspark/+bug/673385)||
 |[Google Play Music](http://play.google.com/music/listen)|Yes|?|||
-|[Grooveshark](http://grooveshark.com/)|Almost|[Yes](http://html5.grooveshark.com/)|[823340](https://bugs.launchpad.net/lightspark/+bug/823340)|A bit laggy|
-|[Panoramio Look Around](http://nv0.panoramio.com/navigate.php?id=24032665)|Yes|No|[622346](https://bugs.launchpad.net/lightspark/+bug/622346)|flickers, graphical glitches|
+|[~~Grooveshark~~](~~http://grooveshark.com/~~)|Almost|[Yes](http://html5.grooveshark.com/)|[823340](https://bugs.launchpad.net/lightspark/+bug/823340)|Grooveshark shut in 2015.
+|[~~Panoramio Look Around~~](~~http://nv0.panoramio.com/navigate.php?id=24032665~~)|Yes|No|[622346](https://bugs.launchpad.net/lightspark/+bug/622346)|Google shut Panoramio in 2016.|
 |[Slideshare](http://www.slideshare.net/)|No|Yes|[730555](https://bugs.launchpad.net/lightspark/+bug/730555)|moved on to html5|
 |[Soundcloud](http://soundcloud.com/)|Partially|?|||
 |[SVT Play](http://www.svtplay.se/)|Yes|No|[653579](https://bugs.launchpad.net/lightspark/+bug/653579)||
@@ -35,6 +35,19 @@
 |[CNBC](https://www.cnbc.com/world/?region=world)|Yes|Yes||Videos are played without issues. Requires to disable adblock. Html5 player is also available. Tested on Lightspark 0.8.0|
 |[CBS](http://www.cbs.com/)|No|?|[#306](https://github.com/lightspark/lightspark/issues/306)|See github ticket #306. No videos playable. Tested on Lightspak 0.8.0|
 |[Amazon Music](https://music.amazon.com)|Yes|?|[#309](https://github.com/lightspark/lightspark/issues/309)|needs special user agent, see github ticket #309|
+|[CCTV](http://english.cctv.com)|?|No||To best tested|
+|[MangoTV](https://mgtv.com)|?|No||To best tested|
+|[iQiy(and PPS.tv)](https://www.iqiy.com)|?|No||To best tested|
+|[Youku](https://youku.com)|No|Yes||Tested on Lightspark 0.8.0|
+|[AcFun](http://acfun.cn)|?|No||To best tested|
+|[Afreecatv](http://afreecatv.com/)|?|No||To best tested|
+|[Le.com](http://www.le.com)|?|No||To best tested|
+|[QQ Video](https://v.qq.cn)|?|Yes|HTML5 player offered if Flash is not installed|
+|[Tudou](http://tudou.com)|?|Yes||Probably moved on to HTML5|
+|[PPTV](http://pptv.com)|?|No||To best tested|
+|[Crunchyroll](http://www.crunchyroll.com)|?|No||To best tested|
 See also:
 * http://sourceforge.net/apps/trac/lightspark/wiki/WorkingSiteList
 * http://lightspark.sourceforge.net/appdb/
+
+
