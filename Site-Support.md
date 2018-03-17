@@ -46,6 +46,10 @@
 |[Tudou](http://tudou.com)|?|Yes||Probably moved on to HTML5|
 |[PPTV](http://pptv.com)|?|No||To best tested|
 |[Crunchyroll](http://www.crunchyroll.com)|?|No||To best tested|
+|[Kongregate.com](https://www.kongregate.com/)|?|No||To best tested|
+|[Y8.com](http://www.y8.com)|?|No||To best tested|
+|[Crazygames.com](https://www.crazygames.com)|?|No||To best tested|
+|[FC2Live](https://www.live.fc2.com)|?|No||To best tested|
 See also:
 * http://sourceforge.net/apps/trac/lightspark/wiki/WorkingSiteList
 * http://lightspark.sourceforge.net/appdb/
