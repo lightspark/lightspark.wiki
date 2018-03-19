@@ -6,16 +6,16 @@
 |[AcFun](http://acfun.cn)|?|No||To be tested|
 |[addictinggames.com](http://www.addictinggames.com/)|No|?||Tells you to update your Flash. Tested on Lightspark 0.8.0|
 |[Afreecatv](http://afreecatv.com/)|?|No||To be tested|
-|[Amazon Music](https://music.amazon.com)|Yes|?|[#309](https://github.com/lightspark/lightspark/issues/309)|needs special user agent, see github ticket #309|
+|[Amazon Music](https://music.amazon.com)|Yes|?|[#309](https://github.com/lightspark/lightspark/issues/309)|needs special user agent, see [github ticket #309](https://github.com/lightspark/lightspark/issues/309)|
 |[armorgames.com](http://armorgames.com/)|Partially|?||Some games work, some do not. Tested on Lightspark 0.8.0|
 |[BBC News](http://www.bbc.co.uk/news/)|Yes|Yes|[602805](https://bugs.launchpad.net/lightspark/+bug/602805)|install adblocker on your browser|
-|[CBS](http://www.cbs.com/)|No|?|[#306](https://github.com/lightspark/lightspark/issues/306)|See github ticket #306. No videos playable. Tested on Lightspak 0.8.0|
+|[CBS](http://www.cbs.com/)|No|?|[#306](https://github.com/lightspark/lightspark/issues/306)|See github ticket #306. No videos playable. Tested on Lightspark 0.8.0|
 |[CCTV](http://english.cctv.com)|?|No||To be tested|
 |[Channel4.com](http://www.channel4.com/)|No|?||Unable to play any videos, videos freeze. Tested on Lightspark 0.8.0|
 |[CNBC](https://www.cnbc.com/world/?region=world)|Yes|Yes||Videos are played without issues. Requires to disable adblock. Html5 player is also available. Tested on Lightspark 0.8.0|
 |[CNN News](http://edition.cnn.com/video)|Partially|No||Slow, Lightspark 0.8.0|
 |[Crazygames.com](https://www.crazygames.com)|?|No||To be tested|
-|[crazymonkeygames.com](http://www.crazymonkeygames.com/)|No|?|[#303](https://github.com/lightspark/lightspark/issues/303)|See github ticket #303. Games either crash or freeze.Tested on Lightspark 0.8.0|
+|[crazymonkeygames.com](http://www.crazymonkeygames.com/)|No|?|[#303](https://github.com/lightspark/lightspark/issues/303)|See [github ticket #303](https://github.com/lightspark/lightspark/issues/303). Games either crash or freeze. Tested on Lightspark 0.8.0|
 |[Crunchyroll](http://www.crunchyroll.com)|?|No||To be tested|
 |[DAF.fm](http://daf.fm)|No|No|[1187082](https://bugs.launchpad.net/lightspark/+bug/1187082)|Type mismatch in EventDispatcher::removeEventListener|
 |[Dailymotion](http://www.dailymotion.com/)|No|Yes|[653579](https://bugs.launchpad.net/lightspark/+bug/653579)|Used to work|
@@ -33,13 +33,13 @@
 |[newgrounds.com](http://www.newgrounds.com/)|Partially|?||Lightspark 0.8.0 plays games but not movies|
 |[PPTV](http://pptv.com)|?|No||To be tested|
 |[QQ Video](https://v.qq.cn)|?|Yes|HTML5 player offered if Flash is not installed|
-|[Realm of the Mad God](http://www.realmofthemadgod.com/)|Partially|No|[#318]|Sound plays, but game does not display. Tested with version 0.8.0-159-gd6984300.|
+|[Realm of the Mad God](http://www.realmofthemadgod.com/)|Partially|No|[#318](https://github.com/lightspark/lightspark/issues/318)|Sound plays, but game does not display. Tested with version 0.8.0-159-gd6984300.|
 |[Sohu TV](https://tv.sohu.com/)|?|No||To be tested|
 |[Soundcloud](http://soundcloud.com/)|Partially|?|||
-|[Speedtest.net](http://www.speedtest.net/)|No|Yes|[#305](https://github.com/lightspark/lightspark/issues/305)|See github ticket #305. It is possible loading the test but it has many glitches and it is unusable, then it crashes. Tested on Lightspark 0.8.0|
+|[Speedtest.net](http://www.speedtest.net/)|No|Yes|[#305](https://github.com/lightspark/lightspark/issues/305)|See [github ticket #305](https://github.com/lightspark/lightspark/issues/305). It is possible loading the test but it has many glitches and it is unusable, then it crashes. Tested on Lightspark 0.8.0|
 |[TED](https://www.ted.com/)|No|Yes|[823243](https://bugs.launchpad.net/lightspark/+bug/823243)||
 |[Tudou](http://tudou.com)|?|Yes||Probably moved on to HTML5|
-|[veoh.com](http://www.veoh.com/)|No|?|[#302](https://github.com/lightspark/lightspark/issues/302)|See github ticket #302, tested on Lightspark 0.8.0|
+|[veoh.com](http://www.veoh.com/)|No|?|[#302](https://github.com/lightspark/lightspark/issues/302)|See [github ticket #302](https://github.com/lightspark/lightspark/issues/302), tested on Lightspark 0.8.0|
 |[Videolectures](http://videolectures.net/)|No|No|||
 |[Vimeo](https://vimeo.com/)|No|Yes|[817462](https://bugs.launchpad.net/lightspark/+bug/817462)|Used to work|
 |[Y8.com](http://www.y8.com)|?|No||To be tested|
