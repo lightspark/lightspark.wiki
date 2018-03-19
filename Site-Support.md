@@ -55,7 +55,8 @@
 |[Twitch](https://www.twitch.tv/)|?|Yes||moved on to html5|
 |[VK](https://vk.com/)|?|Yes||moved on to html5|
 |[YouTube](https://www.youtube.com/)|Partially|Yes||moved on to html5|
-See also:
+
+## See also
 * http://sourceforge.net/apps/trac/lightspark/wiki/WorkingSiteList
 * http://lightspark.sourceforge.net/appdb/
 
