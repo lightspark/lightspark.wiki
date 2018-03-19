@@ -12,7 +12,7 @@
 |[~~Panoramio Look Around~~](~~http://nv0.panoramio.com/navigate.php?id=24032665~~)|Yes|No|[622346](https://bugs.launchpad.net/lightspark/+bug/622346)|Google shut Panoramio in 2016.|
 |[Slideshare](http://www.slideshare.net/)|No|Yes|[730555](https://bugs.launchpad.net/lightspark/+bug/730555)|moved on to html5|
 |[Soundcloud](http://soundcloud.com/)|Partially|?|||
-|[SVT Play](http://www.svtplay.se/)|Yes|No|[653579](https://bugs.launchpad.net/lightspark/+bug/653579)||
+|[SVT Play](http://www.svtplay.se/)|Yes|Yes|[653579](https://bugs.launchpad.net/lightspark/+bug/653579)|moved on to html5|
 |[TED](https://www.ted.com/)|No|Yes|[823243](https://bugs.launchpad.net/lightspark/+bug/823243)||
 |[Videolectures](http://videolectures.net/)|No|No|||
 |[Vimeo](https://vimeo.com/)|No|Yes|[817462](https://bugs.launchpad.net/lightspark/+bug/817462)|Used to work|
