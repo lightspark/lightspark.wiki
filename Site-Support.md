@@ -50,6 +50,8 @@
 |[Y8.com](http://www.y8.com)|?|No||To best tested|
 |[Crazygames.com](https://www.crazygames.com)|?|No||To best tested|
 |[FC2Live](https://www.live.fc2.com)|?|No||To best tested|
+|[Sohu TV](https://tv.sohu.com/)|?|No||To best tested|
+|[56.com](http://www.56.com/)|?|No||To best tested|
 See also:
 * http://sourceforge.net/apps/trac/lightspark/wiki/WorkingSiteList
 * http://lightspark.sourceforge.net/appdb/
