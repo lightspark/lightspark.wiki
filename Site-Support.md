@@ -33,7 +33,7 @@
 |[newgrounds.com](http://www.newgrounds.com/)|Partially|?||Lightspark 0.8.0 plays games but not movies|
 |[PPTV](http://pptv.com)|?|No||To be tested|
 |[QQ Video](https://v.qq.cn)|?|Yes|HTML5 player offered if Flash is not installed|
-|[Realm of the Mad God](http://www.realmofthemadgod.com/)|Partially|No|Sound plays, but game does not display. Tested with version 0.8.0-159-gd6984300.|
+|[Realm of the Mad God](http://www.realmofthemadgod.com/)|Partially|No|[#318]|Sound plays, but game does not display. Tested with version 0.8.0-159-gd6984300.|
 |[Sohu TV](https://tv.sohu.com/)|?|No||To be tested|
 |[Soundcloud](http://soundcloud.com/)|Partially|?|||
 |[Speedtest.net](http://www.speedtest.net/)|No|Yes|[#305](https://github.com/lightspark/lightspark/issues/305)|See github ticket #305. It is possible loading the test but it has many glitches and it is unusable, then it crashes. Tested on Lightspark 0.8.0|
