@@ -60,5 +60,7 @@
 ## See also
 * ~~http://sourceforge.net/apps/trac/lightspark/wiki/WorkingSiteList~~ Dead link as March 2018. 
 * ~~http://lightspark.sourceforge.net/appdb/~~  504 Gateway Time-out as March 2018.
+* https://www.adobe.com/devnet/actionscript/samples.html 
+ActionScript 3 samples for Flash Professional
 
 
