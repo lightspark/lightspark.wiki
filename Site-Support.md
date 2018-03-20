@@ -58,7 +58,7 @@
 |[YouTube](https://www.youtube.com/)|Partially|Yes||moved on to html5|
 
 ## See also
-* http://sourceforge.net/apps/trac/lightspark/wiki/WorkingSiteList
-* http://lightspark.sourceforge.net/appdb/
+* ~~http://sourceforge.net/apps/trac/lightspark/wiki/WorkingSiteList~~ Dead link as March 2018. 
+* ~~http://lightspark.sourceforge.net/appdb/~~  504 Gateway Time-out as March 2018.
 
 
