@@ -1,9 +1,9 @@
 # Main (big) tasks for version 1.0
 
 * fix all tests currently failing in Tamarin test suite (see tests/make_tamarin for instructions)  
-We currently have 99% test coverage (94129 successful and 334 failed)
+We currently have 99% test coverage (94366 successful and 250 failed)
 * implement missing classes/methods/properties (see tools/pygil for generating a list of missing stuff)  
-We currently have ~57% of classes/methods/properties implemented
+We currently have ~62% of classes/methods/properties implemented
 * implement all stuff marked as "NOT_IMPLEMENTED" 
 * get performance comparable to Adobe player...
 
