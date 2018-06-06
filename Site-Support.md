@@ -14,7 +14,6 @@
 |[Channel4.com](http://www.channel4.com/)|No|?||Unable to play any videos, videos freeze. Tested on Lightspark 0.8.0|
 |[CNBC](https://www.cnbc.com/world/?region=world)|Yes|Yes||Videos are played without issues. Requires to disable adblock. Html5 player is also available. Tested on Lightspark 0.8.0|
 |[CNN News](http://edition.cnn.com/video)|Partially|No||Slow, Lightspark 0.8.0|
-|[Crazygames.com](https://www.crazygames.com)|?|No||To be tested|
 |[crazymonkeygames.com](http://www.crazymonkeygames.com/)|No|?|[#303](https://github.com/lightspark/lightspark/issues/303)|See [github ticket #303](https://github.com/lightspark/lightspark/issues/303). Games either crash or freeze. Tested on Lightspark 0.8.0|
 |[Crunchyroll](http://www.crunchyroll.com)|?|No||To be tested|
 |[DAF.fm](http://daf.fm)|No|No|[1187082](https://bugs.launchpad.net/lightspark/+bug/1187082)|Type mismatch in EventDispatcher::removeEventListener|
@@ -47,6 +46,7 @@
 ## Web sites that do not seem to have Flash content now
 | **Site** | **Status** | **HTML5** | **Bug report** | **Other** |
 |:---------|------------|-----------|-----------------|----------:|
+|[Crazygames.com](https://www.crazygames.com)|No|No||Uses WebGL and WebAssembly|
 |[Facebook](https://facebook.com)|?|Yes||moved on to html5|
 |[github](https://github.com)|No|No|||
 |[~~Grooveshark~~](~~http://grooveshark.com/~~)|Almost|[Yes](http://html5.grooveshark.com/)|[823340](https://bugs.launchpad.net/lightspark/+bug/823340)|Grooveshark shut in 2015.
