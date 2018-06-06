@@ -18,7 +18,8 @@
 |[Crunchyroll](http://www.crunchyroll.com)|?|No||To be tested|
 |[DAF.fm](http://daf.fm)|No|No|[1187082](https://bugs.launchpad.net/lightspark/+bug/1187082)|Type mismatch in EventDispatcher::removeEventListener|
 |[Dailymotion](http://www.dailymotion.com/)|No|Yes|[653579](https://bugs.launchpad.net/lightspark/+bug/653579)|Used to work|
-|[FC2Live](https://www.live.fc2.com)|?|No||To be tested|
+|[crazymonkeygames.com](http://www.crazymonkeygames.com/)|No|?|[#303](https://github.com/lightspark/lightspark/issues/303)|See [github ticket #303](https://github.com/lightspark/lightspark/issues/303). Games either crash or freeze. Tested on Lightspark 0.8.0|
+|[FC2Live](https://www.live.fc2.com)|No|No|[ #323](https://github.com/lightspark/lightspark/issues/323)|See [github ticket #323](https://github.com/lightspark/lightspark/issues/323) Variable Camera is not defined. Tested on Lightspark 0.8.1|
 |[flashgames247.com](https://www.flashgames247.com)|Partially|?||Some games work, some do not. Tested on Lightspark 0.8.0|
 |[freeonlinegames.com](http://www.freeonlinegames.com/)|Partially|?||Some games work, some do not. Tested on Lightspark 0.8.0|
 |[Google maps Streetview](https://maps.google.com/)|Partially|[Yes](http://www.instantstreetview.com/)|[673385](https://bugs.launchpad.net/lightspark/+bug/673385)||
