@@ -2,7 +2,7 @@
 
 | **Site** | **Status** | **HTML5** | **Bug report** | **Other** |
 |:---------|------------|-----------|-----------------|----------:|
-|[56.com](http://www.56.com/)|?|No||To be tested|
+|[56.com](http://www.56.com/)|?|No|[#324](https://github.com/lightspark/lightspark/issues/3324)|See [github ticket #324](https://github.com/lightspark/lightspark/issues/324). TypeError: Error #1070. Tested on Lightspark 0.8.1|
 |[AcFun](http://acfun.cn)|No|No|[#324](https://github.com/lightspark/lightspark/issues/3324)|See [github ticket #324](https://github.com/lightspark/lightspark/issues/324). TypeError: Error #1070. Tested on Lightspark 0.8.1|
 |[addictinggames.com](http://www.addictinggames.com/)|No|?||Tells you to update your Flash. Tested on Lightspark 0.8.0|
 |[Afreecatv](http://afreecatv.com/)|?|No||To be tested|
