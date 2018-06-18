@@ -30,7 +30,7 @@
 |[MangoTV](https://mgtv.com)|No|No|[#324](https://github.com/lightspark/lightspark/issues/3324)|See [github ticket #324](https://github.com/lightspark/lightspark/issues/324). TypeError: Error #1070. Tested on Lightspark 0.8.1|
 |[miniclip.com](https://www.miniclip.com/games/en/)|No|?||Unable to play any games. Either crash or freezes, Lightspark 0.8.0|
 |[newgrounds.com](http://www.newgrounds.com/)|Partially|?||Lightspark 0.8.0 plays games but not movies|
-|[PPTV](http://pptv.com)|?|No||To be tested|
+|[PPTV](http://pptv.com)|No|No|[#324](https://github.com/lightspark/lightspark/issues/3324)|See [github ticket #324](https://github.com/lightspark/lightspark/issues/324). TypeError: Error #1070. Tested on Lightspark 0.8.1|
 |[QQ Video](https://v.qq.cn)|?|Yes|HTML5 player offered if Flash is not installed|
 |[Realm of the Mad God](http://www.realmofthemadgod.com/)|Partially|No|[#318](https://github.com/lightspark/lightspark/issues/318)|Sound plays, but game does not display. Tested with version 0.8.0-159-gd6984300.|
 |[Sohu TV](https://tv.sohu.com/)|?|No||To be tested|
