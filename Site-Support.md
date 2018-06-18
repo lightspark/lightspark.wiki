@@ -14,7 +14,7 @@
 |[Channel4.com](http://www.channel4.com/)|No|?||Unable to play any videos, videos freeze. Tested on Lightspark 0.8.0|
 |[CNBC](https://www.cnbc.com/world/?region=world)|Yes|Yes||Videos are played without issues. Requires to disable adblock. Html5 player is also available. Tested on Lightspark 0.8.0|
 |[CNN News](http://edition.cnn.com/video)|Partially|No||Slow, Lightspark 0.8.0|
-|[crazymonkeygames.com](http://www.crazymonkeygames.com/)|No|No||Games either crash or freeze. Tested on Lightspark 0.8.1|
+|[crazymonkeygames.com](http://www.crazymonkeygames.com/)|No|No||Games either crash or freeze. Tested on Lightspark 0.8.1. Some games play because don' require Flash.|
 |[Crunchyroll](http://www.crunchyroll.com)|?|No||To be tested|
 |[DAF.fm](http://daf.fm)|No|No|[1187082](https://bugs.launchpad.net/lightspark/+bug/1187082)|Type mismatch in EventDispatcher::removeEventListener|
 |[Dailymotion](http://www.dailymotion.com/)|No|Yes|[653579](https://bugs.launchpad.net/lightspark/+bug/653579)|Used to work|
