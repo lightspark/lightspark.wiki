@@ -14,7 +14,7 @@
 |[Channel4.com](http://www.channel4.com/)|No|?||Unable to play any videos, videos freeze. Tested on Lightspark 0.8.0|
 |[CNBC](https://www.cnbc.com/world/?region=world)|Yes|Yes||Videos are played without issues. Requires to disable adblock. Html5 player is also available. Tested on Lightspark 0.8.0|
 |[CNN News](http://edition.cnn.com/video)|Partially|No||Slow, Lightspark 0.8.0|
-|[crazymonkeygames.com](http://www.crazymonkeygames.com/)|No|No||Games either crash or freeze. Tested on Lightspark 0.8.1. Some games play because don' require Flash.|
+|[crazymonkeygames.com](http://www.crazymonkeygames.com/)|No|No||Games either crash or freeze. Tested on Lightspark 0.8.1.|
 |[Crunchyroll](http://www.crunchyroll.com)|?|No||To be tested|
 |[DAF.fm](http://daf.fm)|No|No|[1187082](https://bugs.launchpad.net/lightspark/+bug/1187082)|Type mismatch in EventDispatcher::removeEventListener|
 |[Dailymotion](http://www.dailymotion.com/)|No|Yes|[653579](https://bugs.launchpad.net/lightspark/+bug/653579)|Used to work|
@@ -28,7 +28,7 @@
 |[Kongregate.com](https://www.kongregate.com/)|?|No||To be tested|
 |[Le.com](http://www.le.com)|No|No||Unable to play any videos, videos crash. Tested on Lightspark 0.8.1|
 |[MangoTV](https://mgtv.com)|No|No|[#324](https://github.com/lightspark/lightspark/issues/3324)|See [github ticket #324](https://github.com/lightspark/lightspark/issues/324). TypeError: Error #1070. Tested on Lightspark 0.8.1|
-|[miniclip.com](https://www.miniclip.com/games/en/)|No|?||Unable to play any games. Either crash or freezes, Lightspark 0.8.0|
+|[miniclip.com](https://www.miniclip.com/games/en/)|No|?||Unable to play any games. Either crash or freezes, Lightspark 0.8.1. Some games play because don' require Flash.|
 |[newgrounds.com](http://www.newgrounds.com/)|Partially|?||Lightspark 0.8.0 plays games but not movies|
 |[PPTV](http://pptv.com)|No|No|[#324](https://github.com/lightspark/lightspark/issues/3324)|See [github ticket #324](https://github.com/lightspark/lightspark/issues/324). TypeError: Error #1070. Tested on Lightspark 0.8.1|
 |[QQ Video](https://v.qq.cn)|?|Yes|HTML5 player offered if Flash is not installed|
