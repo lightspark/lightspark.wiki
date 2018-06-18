@@ -10,7 +10,7 @@
 |[armorgames.com](http://armorgames.com/)|Partially|?||Some games work, some do not. Tested on Lightspark 0.8.0|
 |[BBC News](http://www.bbc.co.uk/news/)|Yes|Yes|[602805](https://bugs.launchpad.net/lightspark/+bug/602805)|install adblocker on your browser|
 |[CBS](http://www.cbs.com/)|No|?|[#306](https://github.com/lightspark/lightspark/issues/306)|See github ticket #306. No videos playable. Tested on Lightspark 0.8.0|
-|[CCTV](http://english.cctv.com)|?|No||To be tested|
+|[CCTV](http://english.cctv.com)|No|No|[#326](https://github.com/lightspark/lightspark/issues/326)|See [github ticket #326](https://github.com/lightspark/lightspark/issues/326). No videos playable. Tested on Lightspark 0.8.1|
 |[Channel4.com](http://www.channel4.com/)|No|?||Unable to play any videos, videos freeze. Tested on Lightspark 0.8.0|
 |[CNBC](https://www.cnbc.com/world/?region=world)|Yes|Yes||Videos are played without issues. Requires to disable adblock. Html5 player is also available. Tested on Lightspark 0.8.0|
 |[CNN News](http://edition.cnn.com/video)|Partially|No||Slow, Lightspark 0.8.0|
