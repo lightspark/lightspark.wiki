@@ -27,7 +27,7 @@
 |[iQiy(and PPS.tv)](https://www.iqiy.com)|?|No||To be tested|
 |[Kongregate.com](https://www.kongregate.com/)|?|No||To be tested|
 |[Le.com](http://www.le.com)|No|No||Unable to play any videos, videos crash. Tested on Lightspark 0.8.1|
-|[MangoTV](https://mgtv.com)|?|No||To be tested|
+|[MangoTV](https://mgtv.com)|No|No|[#324](https://github.com/lightspark/lightspark/issues/3324)|See [github ticket #324](https://github.com/lightspark/lightspark/issues/324). TypeError: Error #1070. Tested on Lightspark 0.8.1|
 |[miniclip.com](https://www.miniclip.com/games/en/)|No|?||Unable to play any games. Either crash or freezes, Lightspark 0.8.0|
 |[newgrounds.com](http://www.newgrounds.com/)|Partially|?||Lightspark 0.8.0 plays games but not movies|
 |[PPTV](http://pptv.com)|?|No||To be tested|
