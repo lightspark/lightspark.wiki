@@ -29,7 +29,7 @@
 |[Le.com](http://www.le.com)|No|No||Unable to play any videos, videos crash. Tested on Lightspark 0.8.1|
 |[MangoTV](https://mgtv.com)|No|No|[#324](https://github.com/lightspark/lightspark/issues/3324)|See [github ticket #324](https://github.com/lightspark/lightspark/issues/324). TypeError: Error #1070. Tested on Lightspark 0.8.1|
 |[miniclip.com](https://www.miniclip.com/games/en/)|No|?||Unable to play any games. Either crash or freezes, Lightspark 0.8.1. Some games play because don' require Flash.|
-|[newgrounds.com](http://www.newgrounds.com/)|Partially|?||Lightspark 0.8.0 plays games but not movies|
+|[newgrounds.com](http://www.newgrounds.com/)|Partially|?||Lightspark 0.8.1 plays games but not movies, as June 2018 movies seem to have switched to HTML5.|
 |[PPTV](http://pptv.com)|No|No|[#324](https://github.com/lightspark/lightspark/issues/3324)|See [github ticket #324](https://github.com/lightspark/lightspark/issues/324). TypeError: Error #1070. Tested on Lightspark 0.8.1|
 |[QQ Video](https://v.qq.cn)|No|Yes|[#327](https://github.com/lightspark/lightspark/issues/3327)|See [github ticket #327](https://github.com/lightspark/lightspark/issues/3327). TypeError: Error #1034: Type Coercion failed. Tested on Lightspark 0.8.1, HTML5 player offered if Flash is not installed.|
 |[Realm of the Mad God](http://www.realmofthemadgod.com/)|Partially|No|[#318](https://github.com/lightspark/lightspark/issues/318)|Sound plays, but game does not display. Tested with version 0.8.0-159-gd6984300.|
@@ -40,8 +40,8 @@
 |[veoh.com](http://www.veoh.com/)|No|?|[#302](https://github.com/lightspark/lightspark/issues/302)|See [github ticket #302](https://github.com/lightspark/lightspark/issues/302), tested on Lightspark 0.8.0|
 |[Videolectures](http://videolectures.net/)|No|No|||
 |[Vimeo](https://vimeo.com/)|No|Yes|[817462](https://bugs.launchpad.net/lightspark/+bug/817462)|Used to work|
-|[Y8.com](http://www.y8.com)|?|No||To be tested|
-|[Youku](https://youku.com)|No|Yes||Tested on Lightspark 0.8.0|
+|[Y8.com](http://www.y8.com)|No|No|[#329](https://github.com/lightspark/lightspark/issues/329)|See [github ticket #329](https://github.com/lightspark/lightspark/issues/329), tested on Lightspark 0.8.1|
+|[Youku](https://youku.com)|No|Yes||Lightspark crashes without possibility to view error. Tested on Lightspark 0.8.1|
 ## Web sites that do not seem to have Flash content now
 | **Site** | **Status** | **HTML5** | **Bug report** | **Other** |
 |:---------|------------|-----------|-----------------|----------:|
