@@ -25,6 +25,7 @@
 |[Google Play Music](http://play.google.com/music/listen)|Yes|?|||
 |[gradpoint](http://www.gradpoint.com)|Yes|?|||
 |[iQiy(and PPS.tv)](https://www.iqiy.com)|?|No||To be tested|
+|[kizoa.com](http://www.56.com/)|No|No|[#337](https://github.com/lightspark/lightspark/issues/3337)|See [github ticket #337](https://github.com/lightspark/lightspark/issues/337). Error #1070: Method notification not found on XML. Tested on Lightspark 0.8.1|
 |[Kongregate.com](https://www.kongregate.com/)|?|No||To be tested|
 |[Le.com](http://www.le.com)|No|No||Unable to play any videos, videos crash. Tested on Lightspark 0.8.1|
 |[MangoTV](https://mgtv.com)|No|No|[#324](https://github.com/lightspark/lightspark/issues/3324)|See [github ticket #324](https://github.com/lightspark/lightspark/issues/324). TypeError: Error #1070. Tested on Lightspark 0.8.1|
