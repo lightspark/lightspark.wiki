@@ -38,6 +38,7 @@
 |[Soundcloud](http://soundcloud.com/)|Partially|?|||
 |[Speedtest.net](http://www.speedtest.net/)|No|Yes|[#305](https://github.com/lightspark/lightspark/issues/305)|See [github ticket #305](https://github.com/lightspark/lightspark/issues/305). It is possible loading the test but it has many glitches and it is unusable, then it crashes. Tested on Lightspark 0.8.0|
 |[TED](https://www.ted.com/)|No|Yes|[823243](https://bugs.launchpad.net/lightspark/+bug/823243)||
+|[Tenhou.net](http://tenhou.net/0/)|No|No|| Frozen imagine, no error thrown, tested on Lightspark 0.8.1|
 |[veoh.com](http://www.veoh.com/)|No|?|[#302](https://github.com/lightspark/lightspark/issues/302)|See [github ticket #302](https://github.com/lightspark/lightspark/issues/302), tested on Lightspark 0.8.0|
 |[Videolectures](http://videolectures.net/)|No|No|||
 |[Vimeo](https://vimeo.com/)|No|Yes|[817462](https://bugs.launchpad.net/lightspark/+bug/817462)|Used to work|
