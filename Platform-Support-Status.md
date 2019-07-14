@@ -19,7 +19,7 @@ Getting continuous binary releases of Lightspark for Ubuntu [is currently in pro
 
 ## Other Platforms
 
-In the past, other platforms have been suggested for Lightspark. If you are interested, please pitch in!
+In the past, other platforms have been suggested for Lightspark. If you are interested, please open a pull request!
 
 Platform | Support | GitHub Issue
 --- | --- | ---
