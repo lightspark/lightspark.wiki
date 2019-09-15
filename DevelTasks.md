@@ -1,11 +1,12 @@
 # Main (big) tasks for version 1.0
 
 * fix all tests currently failing in Tamarin test suite (see tests/make_tamarin for instructions)  
-We currently have 99% test coverage (94366 successful and 250 failed)
+We currently have 99% test coverage (94421 successful and 190 failed)
 * implement missing classes/methods/properties (see tools/pygil for generating a list of missing stuff)  
-We currently have ~62% of classes/methods/properties implemented
+We currently have ~67% of classes/methods/properties implemented
 * implement all stuff marked as "NOT_IMPLEMENTED" 
 * get performance comparable to Adobe player...
+* Full support for AVM1 based swf files
 
 # Improve support of Adobe samples
 http://www.adobe.com/devnet/actionscript/samples.html
@@ -29,9 +30,6 @@ http://www.adobe.com/devnet/actionscript/samples/drawing_3.html
 * Fix TextField display
 
 # General
-
-* Implement the Gnash fallback for the standalone player:  
-Seeing as the current code for the standalone player uses XEmbed anyway, we should be able to implement the gnash fallback in the standalone player, just as we do now for the plugin.
 
 * Clean up standalone player startup execution path:
 The path of execution followed during startup by the standalone player crosses several threads and several classes. Maybe we can simplify this?
