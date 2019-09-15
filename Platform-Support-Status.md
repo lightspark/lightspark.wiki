@@ -4,7 +4,7 @@ As an open-source C++ project, Lightspark is supported on a number of platforms.
 
 ## Windows Support
 
-Releases beginning with 0.9.0 will have a Windows installer. **This installer will include the browser plugins, but they will not be installed automatically.**
+Releases beginning with 0.8.2 have a Windows installer. **This installer will include the browser plugins, but they will not be installed automatically.**
 
 ## Linux Support
 
