@@ -59,6 +59,13 @@
 |[VK](https://vk.com/)|?|Yes||moved on to html5|
 |[YouTube](https://www.youtube.com/)|Partially|Yes||moved on to html5|
 
+## Support for specific Flash applications
+
+| **Application** | **Status** | **Associated issue** | **Other notes** |
+|:---------------|------------|---------|-----------------:|
+|[AimBooster](http://www.aimbooster.com/AimBooster.swf)|Partial||Menus work, button text is a bit misaligned, but attempting to start a session causes the game to freeze.|
+|[Fancy Pants 2](https://game.poki.com/data/0/4/0/4076.swf)|Unsupported|[#399](https://github.com/lightspark/lightspark/issues/399)|
+
 ## See also
 * ~~http://sourceforge.net/apps/trac/lightspark/wiki/WorkingSiteList~~ Dead link as March 2018. 
 * ~~http://lightspark.sourceforge.net/appdb/~~  504 Gateway Time-out as March 2018.
