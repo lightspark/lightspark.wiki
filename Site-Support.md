@@ -61,10 +61,10 @@
 
 ## Support for specific Flash applications
 
-| **Application** | **Status** | **Associated issue** | **Other notes** |
+| **Application** | **Version + Status** | **Associated issue** | **Other notes** |
 |:---------------|------------|---------|-----------------:|
-|[AimBooster](http://www.aimbooster.com/AimBooster.swf)|Partial||Menus work, button text is a bit misaligned, but attempting to start a session causes the game to freeze.|
-|[Fancy Pants 2](https://game.poki.com/data/0/4/0/4076.swf)|Unsupported|[#399](https://github.com/lightspark/lightspark/issues/399)|
+|[AimBooster](http://www.aimbooster.com/AimBooster.swf)|0.8.2-351-gbf2c9f93 - Partial||Menus work, button text is a bit misaligned, but attempting to start a session causes the game to freeze.|
+|[Fancy Pants 2](https://game.poki.com/data/0/4/0/4076.swf)|0.8.2-351-gbf2c9f93 - Unsupported|[#399](https://github.com/lightspark/lightspark/issues/399)|
 
 ## See also
 * ~~http://sourceforge.net/apps/trac/lightspark/wiki/WorkingSiteList~~ Dead link as March 2018. 
