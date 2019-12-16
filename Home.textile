@@ -1,4 +1,4 @@
-"Status of Lightspark support for various websites using Flash":https://github.com/lightspark/lightspark/wiki/Site-Support
+"Status of Lightspark support":https://github.com/lightspark/lightspark/wiki/Site-Support
 
 "Platforms Support Status for Lightspark":https://github.com/lightspark/lightspark/wiki/Platform-Support-Status
 
