@@ -1,4 +1,4 @@
-"Status of Lightspark support":https://github.com/lightspark/lightspark/wiki/Site-Support
+"Status of Lightspark support":https://github.com/lightspark/lightspark/wiki/Status-of-Lightspark-support
 
 "Platforms Support Status for Lightspark":https://github.com/lightspark/lightspark/wiki/Platform-Support-Status
 
