@@ -6,6 +6,7 @@
 |[AimBooster](http://www.aimbooster.com/AimBooster.swf)|0.8.2-351-gbf2c9f93 - Partial||Menus work, button text is a bit misaligned, but attempting to start a session causes the game to freeze.|
 |[QWOP](http://www.foddy.net/athletics.swf)|0.8.2-396-g98927338 - Seems to run perfectly||
 |[Fancy Pants 2](https://game.poki.com/data/0/4/0/4076.swf)|0.8.2-351-gbf2c9f93 - Unsupported|[#399](https://github.com/lightspark/lightspark/issues/399)|
+|[Run 2](https://9abe847c-a-62cb3a1a-s-sites.googlegroups.com/site/baroneflash/run-2/run2.swf)|0.8.2-424-gde923506 - Has some graphical glitches, and using options to change framerate or speed either doesn't work or has strange results, otherwise the game is quite playable||
 
 ## Support for various websites using Flash
 
