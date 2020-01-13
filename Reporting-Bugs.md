@@ -6,27 +6,27 @@ Anyway, we ask you kindly to take a few minutes to report a bug for issues you f
 [here](https://github.com/lightspark/lightspark/issues)
 
 # What?
-First of all a bit of terminology:
+First of all, a bit of terminology:
 
-**Failure** You receive a black window instead of the flash content with a white text such as `We're sorry, Lightspark encountered a yet unsupported Flash file`
+**Failure** - You receive a black window instead of the flash content, with text that reads: `We're sorry, Lightspark encountered a yet unsupported Flash file.`
 
-**Crash** Your browser crashes (e.g. browser window disappears) or the browser tells that `A plugin as crashed` or similar message.
+**Crash** - Your browser crashes (e.g. browser window disappears) or the browser tells that `A plugin has crashed` or similar message.
 
-**Unsupported** Lightspark shows something, but not enough to be usable
+**Unsupported** - Lightspark shows something, but not enough to be usable.
 
-**Glitch** Lightspark shows most of the content, which is usable, but still something looks wrong
+**Glitch** - Lightspark shows most of the content, which is usable, but it looks wrong.
 
 
 We are especially interested in **Crash** events, since they should really not happen. But please report all kind of problems.
 # How?
-This is a minimal amount of information that is critical for us to track down the issue
+This is a minimal amount of information that is critical for us to track down the issue.
 
-1. Public URL of the web site causing the problem. Flash application available only after login or only in specific countries are more difficult to debug.
+1. Public URL of the web site causing the problem. Flash application available only after login or only in specific countries are more difficult to debug. Ideally, a direct link to the swf file in question.
 
 2. If the problem is reproducible by just accessing the site or if any special actions are required (e.g. _Click on the lower left corner to get the crash_). Also report if the problem seems to happen at random
 
-3. The distribution and architecture you are using
+3. The distribution and architecture you are using.
 
-4. The graphics card and driver you are using, especially if reporting a graphics glitch
+4. The graphics card and driver you are using, especially if reporting a graphical glitch.
 
 5. [A backtrace listing](How-to-get-a-backtrace), if reporting a **crash**.
