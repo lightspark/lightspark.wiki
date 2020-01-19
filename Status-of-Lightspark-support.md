@@ -4,6 +4,7 @@
 | **Application** | **Tested version - Status** | **Associated issue** | **Other notes** |
 |:---------------|------------|---------|-----------------:|
 |[AimBooster](http://www.aimbooster.com/AimBooster.swf)|0.8.2-351-gbf2c9f93 - Partial||Menus work, button text is a bit misaligned, but attempting to start a session causes the game to freeze.|
+|[Bloons Tower Defense 4](https://games.nkstatic.com/Games/gameswfs/bloonstd4_moved.swf)|0.8.2-430-g8f2c80b1 - Mostly working||A few minor alignment issues, graphical glitches, etc but the game is somewhat playable.|
 |[QWOP](http://www.foddy.net/athletics.swf)|0.8.2-396-g98927338 - Working|||
 |[Fancy Pants 2](https://game.poki.com/data/0/4/0/4076.swf)|0.8.2-351-gbf2c9f93 - Borked||Doors and HUD show up before they are supposed to, the text of the credits is missing, and the player is invisible when they should appear after exiting the door at the start.|
 |[Run 2](https://9abe847c-a-62cb3a1a-s-sites.googlegroups.com/site/baroneflash/run-2/run2.swf)|0.8.2-424-gde923506 - Mostly working||Has some graphical glitches, and using options to change framerate or speed either doesn't work or has strange results, otherwise the game is quite playable|
