@@ -24,4 +24,5 @@ In the past, other platforms have been suggested for Lightspark. If you are inte
 Platform | Support | GitHub Issue
 --- | --- | ---
 LibRetro | Unplanned | Requested in [#310](https://github.com/lightspark/lightspark/issues/310)
+Haiku | Unplanned | Requested in [#212](https://github.com/lightspark/lightspark/issues/212)
 iOS | **Never** | Rationale in [#345 (comment)](https://github.com/lightspark/lightspark/issues/345#issuecomment-487810261)
