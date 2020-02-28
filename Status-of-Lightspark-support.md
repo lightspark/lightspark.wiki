@@ -3,7 +3,7 @@
 | **Application** | **Tested version - Status** | **Associated issue** | **Other notes** |
 |:---------------|------------|---------|-----------------:|
 |[AimBooster](http://www.aimbooster.com/AimBooster.swf)|0.8.2-351-gbf2c9f93 - Partial||Menus work, button text is a bit misaligned, but attempting to start a session causes the game to freeze.|
-|[Bloons Tower Defense 4](https://games.nkstatic.com/Games/gameswfs/bloonstd4_moved.swf)|0.8.2-430-g8f2c80b1 - Mostly working||A few minor alignment issues, graphical glitches, etc but the game is somewhat playable.|
+|[Bloons Tower Defense 4](https://games.nkstatic.com/Games/gameswfs/bloonstd4_moved.swf)|0.8.2-430-g8f2c80b1 - Mostly working||A few minor alignment issues, graphical glitches, and UI bugs that affect gameplay, etc, but the game is fairly playable.|
 |[Endless War Defense](https://cache.armorgames.com/files/games/endless-war-defense-6121.swf)|0.8.2-467-gaf8495b2 - Partially working|[#458](https://github.com/lightspark/lightspark/issues/458)|A few graphical issues, especially once actually starting a game, and memory leaks, but the game is technically playable for a few seconds once starting a wave. However, this is cut short by a hang and a rapid memory leak.|
 |[Fancy Pants 2](https://game.poki.com/data/0/4/0/4076.swf)|0.8.2-351-gbf2c9f93 - Borked||Doors and HUD show up before they are supposed to, the text of the credits is missing, and the player is invisible when they should appear after exiting the door at the start.|
 |[QWOP](http://www.foddy.net/athletics.swf)|0.8.2-396-g98927338 - Working|||
