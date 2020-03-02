@@ -10,7 +10,6 @@ We currently have ~71% of classes/methods/properties implemented
 
 # some smaller tasks
 
-* implement support for ContextMenu 
 * implement settings dialog similar to the one provided by the adobe player.
 
 both preferably without adding some dependency like gtk or Qt, maybe using SDL2 2d graphics?
