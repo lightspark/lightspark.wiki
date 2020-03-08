@@ -54,6 +54,7 @@ If you have tested an application not mentioned here, feel free to contribute an
 |[Tenhou.net](http://tenhou.net/0/)|No|No|| Frozen imagine, no error thrown, tested on Lightspark 0.8.1|
 |[veoh.com](http://www.veoh.com/)|No|?|[#302](https://github.com/lightspark/lightspark/issues/302)|See [github ticket #302](https://github.com/lightspark/lightspark/issues/302), tested on Lightspark 0.8.0|
 |[Videolectures](http://videolectures.net/)|No|No|||
+|[Vk](https://vk.com/)|?|?||To be tested. Flash is used as March 2020 for videos sent in chat accessed from computer browser|
 |[Vimeo](https://vimeo.com/)|No|Yes|[817462](https://bugs.launchpad.net/lightspark/+bug/817462)|Used to work|
 |[Y8.com](http://www.y8.com)|No|No|[#329](https://github.com/lightspark/lightspark/issues/329)|See [github ticket #329](https://github.com/lightspark/lightspark/issues/329), tested on Lightspark 0.8.1|
 |[Youku](https://youku.com)|No|Yes||Lightspark crashes without possibility to view error. Tested on Lightspark 0.8.1|
