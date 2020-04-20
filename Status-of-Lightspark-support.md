@@ -6,6 +6,7 @@
 |[Bloons Tower Defense 4](https://games.nkstatic.com/Games/gameswfs/bloonstd4_moved.swf)|0.8.2-430-g8f2c80b1 - Mostly working||A few minor alignment issues, graphical glitches, and UI bugs that affect gameplay, etc, but the game is fairly playable.|
 |[Endless War Defense](https://cache.armorgames.com/files/games/endless-war-defense-6121.swf)|0.8.2-453-gfa6bddd1 - Partially working||A few graphical issues, especially once actually starting a game, and memory leaks, but the game is technically playable for once starting a wave. However, this is cut short by a more rapid memory leak.|
 |[Fancy Pants 2](https://game.poki.com/data/0/4/0/4076.swf)|0.8.2-351-gbf2c9f93 - Borked||Doors and HUD show up before they are supposed to, the text of the credits is missing, and the player is invisible when they should appear after exiting the door at the start.|
+|[Johnny Upgrade](https://cache.armorgames.com/files/games/johnny-upgrade-13189.swf)|0.8.2-453-gfa6bddd1 - Not quite playable||Needs to be run with `-ne`, see [this comment](https://github.com/lightspark/lightspark/issues/457#issuecomment-593090112). The game then loads, but doesn't work properly.|
 |[QWOP](http://www.foddy.net/athletics.swf)|0.8.2-396-g98927338 - Working|||
 |[Run 2](https://9abe847c-a-62cb3a1a-s-sites.googlegroups.com/site/baroneflash/run-2/run2.swf)|0.8.2-424-gde923506 - Mostly working||Has some graphical glitches, and using options to change framerate or speed either doesn't work or has strange results, otherwise the game is quite playable.|
 
