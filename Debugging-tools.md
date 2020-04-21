@@ -7,7 +7,7 @@ This page lists some useful tools and hints for understanding why an SWF file is
 ### Standalone ###
 
 ```bash
-lightspark -l 4 file.swf > log 2>&1
+lightspark -l 4 file.swf &> log
 ```
 
 ### Plugin ###
@@ -15,7 +15,7 @@ lightspark -l 4 file.swf > log 2>&1
 Close all Firefox windows first.
 
 ```bash
-LIGHTSPARK_PLUGIN_LOGLEVEL=4 firefox http://www.youtube.com > log 2>&1
+LIGHTSPARK_PLUGIN_LOGLEVEL=4 firefox [url] &> log
 ```
 
 ## Logging in the Adobe player ##
