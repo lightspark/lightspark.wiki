@@ -14,6 +14,7 @@ Operating System | Version | Release | Status
 --- | --- | --- | --- 
 Ubuntu | 16.04 | 0.7.2 | In official repositories
 Debian | Jesse | 0.7.2 | In official repositories
+Fedora | 31 | 0.8.1 | In [RPMFusion](https://download1.rpmfusion.org/free/fedora/releases/31/Everything/x86_64/os/repoview/lightspark.html)
 
 Getting continuous binary releases of Lightspark for Ubuntu [is currently in progress](https://github.com/lightspark/lightspark/issues/355).
 
