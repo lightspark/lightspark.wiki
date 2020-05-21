@@ -1,6 +1,6 @@
 ## Support for specific Flash applications
 
-| **Application** | **Tested version/commit - Status** | **Associated issue** | **Other notes** |
+| **Application** | **Status at commit** | **Associated issue** | **Other notes** |
 |:---------------|------------|---------|-----------------:|
 |[AimBooster](http://www.aimbooster.com/AimBooster.swf)|2daf8aa - Partial||Seems to mostly work, except for button text being a bit mis-aligned, and clicks not registering on the targets in-game.|
 |[Bejeweled Twist](https://img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/54948/original/bejeweled_twist.swf)|2daf8aa - Mostly working||The game is functional and playable. There are some minor graphical oddities; the main menu background does not show (I think a recent regression), among other smaller issues.|
@@ -12,9 +12,9 @@
 |[QWOP](http://www.foddy.net/athletics.swf)|e7acd3b - Working|||
 |[Run 2](https://9abe847c-a-62cb3a1a-s-sites.googlegroups.com/site/baroneflash/run-2/run2.swf)|0.8.2-424-gde923506 - Mostly working||Has some graphical glitches, and using options to change framerate or speed either doesn't work or has strange results, otherwise the game is quite playable.|
 |[Running Fred](https://ec3e95b8-a-62cb3a1a-s-sites.googlegroups.com/site/unblockedvevo11/files/Running%20Fred.swf)|0.8.2-453-gfa6bddd1 - Not working||Game must be run with `--avmplus`. Main menu has graphical corruption and is unusable, due to an incomplete Stage3D implementation.|
-|[Zombotron](https://cache.armorgames.com/files/games/zombotron-12000.swf)|0.8.2-453-gfa6bddd1 - Mostly working||Needs to be run with `-s local-with-networking`. Has some graphical oddities, and uses a lot more RAM than it probably needs to, but the game is surprisingly playable; despite some issues with movement, it runs and plays quite well.|
+|[Zombotron](https://cache.armorgames.com/files/games/zombotron-12000.swf)|f7ff612 - Mostly working||Needs to be run with `-s local-with-networking`. Has some graphical oddities, and uses a lot more RAM than it probably needs to, but the game is surprisingly playable, despite some issues with movement.|
 
-If you have tested an application not mentioned here, feel free to contribute another entry.
+If you have tested an application not mentioned here, feel free to contribute another entry. Especially if the game is working, please make sure to include which commit it was tested on.
 
 ## Support for various websites using Flash
 
