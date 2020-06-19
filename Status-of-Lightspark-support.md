@@ -1,3 +1,4 @@
+
 ## Support for specific Flash applications
 
 | **Application** | **Status at commit** | **Associated issue** | **Other notes** |
@@ -8,11 +9,15 @@
 |[Doodle God 2](https://cache.armorgames.com/files/games/doodle-god-2-11411.swf)|2daf8aa - Working||Some text is a bit off, and the game starts to use increased CPU after a few minutes, slowing down a bit, but the game otherwise seems to work fine.|
 |[Endless War Defense](https://cache.armorgames.com/files/games/endless-war-defense-6121.swf)|6f31e86 - Partially working||A few graphical issues, especially once actually starting a game, and memory leaks, but the game is technically playable for once starting a wave. However, this is cut short by a more rapid memory leak.|
 |[Fancy Pants 2](https://game.poki.com/data/0/4/0/4076.swf)|6f31e86 - Borked||Doors and HUD show up before they are supposed to, the text of the credits is missing, and the player is invisible when they should appear after exiting the door at the start.|
+|[Internet Simulator](https://www2.b3ta.com/realistic-internet-simulator/internet-simulator.swf)|dd5f1083 - Mostly working||Game only playable for short time as popup window in-game cannot be dragged and closed.
 |[Johnny Upgrade](https://cache.armorgames.com/files/games/johnny-upgrade-13189.swf)|6f31e86 - Not quite playable||Needs to be run with `-ne`, see [this comment](https://github.com/lightspark/lightspark/issues/457#issuecomment-593090112). The game then loads, but doesn't work properly.|
+|[Magic Pen](http://i.notdoppler.com/files/magicpen.swf)|dd5f1083 - Mostly working||Slow and glitchy but playable. Game may crash. Has to be run with -s local-with-networking.
 |[QWOP](http://www.foddy.net/athletics.swf)|8e34044 - Working||Graphics look slightly worse than Adobe Flash, but the game seems to otherwise work perfectly fine.|
 |[Run 2](https://9abe847c-a-62cb3a1a-s-sites.googlegroups.com/site/baroneflash/run-2/run2.swf)|0.8.2-424-gde923506 - Mostly working||Usually comes up with an unsupported error. However, it has worked sometimes in the past, but this game is finnicky. When it works, it has some graphical glitches, and using options to change framerate or speed either doesn't work or has strange results. But otherwise the game is quite playable when it works.|
 |[Running Fred](https://ec3e95b8-a-62cb3a1a-s-sites.googlegroups.com/site/unblockedvevo11/files/Running%20Fred.swf)|6f31e86 - Not working||Game must be run with `--avmplus`. Main menu has graphical corruption, but the Play button is clickable. After clicking it and waiting on the loading screen, an Unsupported error appears.|
+|[The Idiot Test](http://theidiottest.org/theidiottest.swf)|dd5f1083 - Working|
 |[Zombotron](https://cache.armorgames.com/files/games/zombotron-12000.swf)|6f31e86 - Mostly working||Needs to be run with `-s local-with-networking`. Has some graphical oddities, and uses a lot more RAM than it probably needs to, but the game is surprisingly playable, despite some issues with character movement.|
+
 
 If you have tested an application not mentioned here, feel free to contribute another entry. Especially if the game is working, please make sure to include which commit it was tested on.
 
