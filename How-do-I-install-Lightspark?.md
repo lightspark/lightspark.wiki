@@ -1,1 +1,0 @@
-How do I install Lightspark on Brave? (Browser's based off from Chromium)
