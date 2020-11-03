@@ -3,8 +3,8 @@
 
 | **Application** | **Status at commit** | **Associated issue** | **Other notes** |
 |:---------------|------------|---------|-----------------:|
-|[AimBooster](http://www.aimbooster.com/AimBooster.swf)|2daf8aa - Partial||Seems to mostly work, except for button text being a bit mis-aligned, and clicks not registering on the targets in-game.|
-|[Bejeweled Twist](https://img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/54948/original/bejeweled_twist.swf)|2daf8aa - Mostly working||The game is functional and playable. There are some minor graphical oddities; the main menu background does not show (I think a recent regression), among other smaller issues.|
+|[AimBooster](http://www.aimbooster.com/AimBooster.swf)|3e9ac0c - Mostly working||Seems to mostly work, just some buttons and stuff are a bit flickery, and some text is mis-aligned.|
+|[Bejeweled Twist](https://img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/54948/original/bejeweled_twist.swf)|3e9ac0c - Mostly working||The game is functional and playable. There are some minor graphical oddities; the main menu background does not show, among other smaller issues.|
 |[Bloons Tower Defense 4](https://games.nkstatic.com/Games/gameswfs/bloonstd4_moved.swf)|2daf8aa - Mostly working||A few minor alignment issues, graphical glitches, and UI bugs that affect gameplay, etc, but the game is fairly playable.|
 |[Doodle God 2](https://cache.armorgames.com/files/games/doodle-god-2-11411.swf)|2daf8aa - Working||Some text is a bit off, and the game starts to use increased CPU after a few minutes, slowing down a bit, but the game otherwise seems to work fine.|
 |[Endless War Defense](https://cache.armorgames.com/files/games/endless-war-defense-6121.swf)|6f31e86 - Partially working||A few graphical issues, especially once actually starting a game, and memory leaks, but the game is technically playable for once starting a wave. However, this is cut short by a more rapid memory leak.|
