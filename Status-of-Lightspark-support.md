@@ -56,7 +56,6 @@ If you have tested an application not mentioned here, feel free to contribute an
 |[newgrounds.com](http://www.newgrounds.com/)|Partially|?||Lightspark 0.8.1 plays games but not movies, as June 2018 movies seem to have switched to HTML5.|
 |[PPTV](http://pptv.com)|No|No|[#324](https://github.com/lightspark/lightspark/issues/3324)|See [github ticket #324](https://github.com/lightspark/lightspark/issues/324). TypeError: Error #1070. Tested on Lightspark 0.8.1|
 |[QQ Video](https://v.qq.cn)|No|Yes|[#327](https://github.com/lightspark/lightspark/issues/3327)|See [github ticket #327](https://github.com/lightspark/lightspark/issues/3327). TypeError: Error #1034: Type Coercion failed. Tested on Lightspark 0.8.1, HTML5 player offered if Flash is not installed.|
-|[Realm of the Mad God](http://www.realmofthemadgod.com/)|Partially|No|[#318](https://github.com/lightspark/lightspark/issues/318)|Sound plays, but game does not display. Tested with version 0.8.0-159-gd6984300.|
 |[Sohu TV](https://tv.sohu.com/)|No|No|[#324](https://github.com/lightspark/lightspark/issues/3324)|See [github ticket #324](https://github.com/lightspark/lightspark/issues/324). TypeError: Error #1070. Tested on Lightspark 0.8.1|
 |[Soundcloud](http://soundcloud.com/)|Partially|?|||
 |[Speedtest.net](http://www.speedtest.net/)|No|Yes|[#305](https://github.com/lightspark/lightspark/issues/305)|See [github ticket #305](https://github.com/lightspark/lightspark/issues/305). It is possible loading the test but it has many glitches and it is unusable, then it crashes. Tested on Lightspark 0.8.0|
@@ -76,6 +75,7 @@ If you have tested an application not mentioned here, feel free to contribute an
 |[github](https://github.com)|No|No|||
 |[~~Grooveshark~~](~~http://grooveshark.com/~~)|Almost|[Yes](http://html5.grooveshark.com/)|[823340](https://bugs.launchpad.net/lightspark/+bug/823340)|Grooveshark shut in 2015.
 |[~~Panoramio Look Around~~](~~http://nv0.panoramio.com/navigate.php?id=24032665~~)|Yes|No|[622346](https://bugs.launchpad.net/lightspark/+bug/622346)|Google shut Panoramio in 2016.|
+|[Realm of the Mad God](http://www.realmofthemadgod.com/)|Partially|No|[#318](https://github.com/lightspark/lightspark/issues/318)|Sound plays, but game does not display. Tested with version 0.8.0-159-gd6984300. Since replaced by a desktop application.|
 |[Slideshare](http://www.slideshare.net/)|No|Yes|[730555](https://bugs.launchpad.net/lightspark/+bug/730555)|moved on to html5|
 |[SVT Play](http://www.svtplay.se/)|Yes|Yes|[653579](https://bugs.launchpad.net/lightspark/+bug/653579)|moved on to html5|
 |[Tudou](http://tudou.com)|?|Yes||moved on to HTML5|
