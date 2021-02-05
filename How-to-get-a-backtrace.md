@@ -1,4 +1,4 @@
-After a crash, the most critical piece of information to get is the stack backtrace, which shows the call sequence that leads to the issue. First of all, make sure you have lightspark's debug symbols installed, either by compiling from source (`./build -d`), or installing the appropriate debug package for your distribution.
+After a crash, the most critical piece of information to get is the stack backtrace, which shows the call sequence that leads to the issue. First of all, make sure you have lightspark's debug symbols installed, either by compiling from source (`./build.sh -d`), or installing the appropriate debug package for your distribution.
 
 ## Firefox
 
