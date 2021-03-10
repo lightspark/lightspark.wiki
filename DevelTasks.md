@@ -8,6 +8,10 @@ We currently have ~78% of classes/methods/properties implemented
 * get performance comparable to Adobe player...
 * add missing methods for AVM1 based swf files
 
+# smaller tasks
+
+* implement hardware decoding of movies using ffmpeg.
+
 # Improve support of Adobe samples
 http://www.adobe.com/devnet/actionscript/samples.html
 
