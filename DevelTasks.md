@@ -12,6 +12,7 @@ We currently have ~78% of classes/methods/properties implemented
 
 * implement multiline and word wrapping features for TextFields
 * implement handling of filters (see flash.filters package)
+* implement rendering of morphshapes
 * implement missing Blendmodes
 * implement hardware decoding of movies using ffmpeg.
 
