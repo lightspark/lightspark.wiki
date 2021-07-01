@@ -12,7 +12,7 @@ This documentation is not complete so update if needed.
 | Chromium                                      | No       |
 | Waterfox                                      | No       |
 | Falcon                                        | No       |
-| MyPal                                         | Untested |
+| MyPal                                         | Yes      |
 
 ## Guide
 
