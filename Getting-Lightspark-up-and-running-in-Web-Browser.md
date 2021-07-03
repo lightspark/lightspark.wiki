@@ -3,16 +3,16 @@
 This documentation is not complete so update if needed.
 
 ## Support matrix
-| Web browser                                   | Support  |
-|-----------------------------------------------|----------|
-| [Pale Moon](https://www.palemoon.org/)        | Yes      |
-| [Basilisk](https://www.basilisk-browser.org/) | Yes      |
-| Firefox                                       | No       |
-| Chrome                                        | No       |
-| Chromium                                      | No       |
-| Waterfox                                      | No       |
-| Falcon                                        | No       |
-| MyPal                                         | Yes      |
+| Web browser                                   | Windows  | Linux  |
+|-----------------------------------------------|----------|--------|
+| [Pale Moon](https://www.palemoon.org/)        | Yes      |untested|
+| [Basilisk](https://www.basilisk-browser.org/) | Yes      |untested|
+| Firefox                                       | No       |No      |
+| Chrome                                        | No       |No      |
+| Chromium                                      | No       |No      |
+| Waterfox                                      | No       |Yes     |
+| Falcon                                        | No       |untested|
+| MyPal                                         | Yes      |untested|
 
 ## Guide
 
@@ -31,4 +31,12 @@ if you are using the x86 version.
 Open Folder button.
 7. Create "plugins" folder
 8. Paste files
+</pre>
+### Linux
+<pre>
+Many Distributions have Lightspark in their repositories
+(with the notable exception of Ubuntu/Debian-based ones)
+
+**Waterfox (works)**
+Archlinux: just install lightspark and waterfox from the AUR
 </pre>
