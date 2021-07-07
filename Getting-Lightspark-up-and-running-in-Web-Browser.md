@@ -5,7 +5,7 @@ This documentation is not complete so update if needed.
 ## Support matrix
 | Web browser                                   | Windows  | Linux  |
 |-----------------------------------------------|----------|--------|
-| [Pale Moon](https://www.palemoon.org/)        | Yes      |untested|
+| [Pale Moon](https://www.palemoon.org/)        | Yes      |Yes     |
 | [Basilisk](https://www.basilisk-browser.org/) | Yes      |untested|
 | Firefox                                       | No       |No      |
 | Chrome                                        | No       |No      |
@@ -17,8 +17,8 @@ This documentation is not complete so update if needed.
 ## Guide
 
 ### Windows
-<pre>
-**Pale Moon (works)**
+
+**Pale Moon**
 
 1. Download Pale Moon here (https://www.palemoon.org/).
 2. Install Pale Moon.
@@ -31,12 +31,14 @@ if you are using the x86 version.
 Open Folder button.
 7. Create "plugins" folder
 8. Paste files
-</pre>
+
 ### Linux
-<pre>
+
 Many Distributions have Lightspark in their repositories
 (with the notable exception of Ubuntu/Debian-based ones)
 
-**Waterfox (works)**
+**Pale Moon**
+Install Lightspark as usual. See here (https://github.com/lightspark/lightspark/issues/775#issuecomment-870985730) if stuck.
+
+**Waterfox**
 Archlinux: just install lightspark and waterfox from the AUR
-</pre>
