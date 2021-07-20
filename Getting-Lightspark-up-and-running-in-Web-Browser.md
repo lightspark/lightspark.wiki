@@ -6,13 +6,12 @@ This documentation is not complete so update if needed.
 | Web browser                                   | Windows  | Linux  |
 |-----------------------------------------------|----------|--------|
 | [Pale Moon](https://www.palemoon.org/)        | Yes      |Yes     |
-| [Basilisk](https://www.basilisk-browser.org/) | Yes      |untested|
 | Firefox                                       | No       |No      |
 | Chrome                                        | No       |No      |
 | Chromium                                      | No       |No      |
 | Waterfox                                      | No       |Yes     |
 | Falcon                                        | No       |untested|
-| MyPal                                         | Yes      |untested|
+| MyPal                                         | Yes      |N/A     |
 
 ## Guide
 
