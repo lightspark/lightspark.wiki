@@ -10,8 +10,11 @@ We currently have ~79% of classes/methods/properties implemented
 
 # smaller tasks
 
-* implement handling of filters (see flash.filters package)
 * implement missing Blendmodes
+
+# nice to have
+
+* implement filters as glsl shaders
 * implement hardware decoding of movies using ffmpeg.
 
 # Improve support of Adobe samples
