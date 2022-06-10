@@ -10,7 +10,7 @@ This documentation is not complete so update if needed.
 | Chrome                                        | No       |No      |
 | Chromium                                      | No       |No      |
 | Waterfox                                      | No       |Yes     |
-| Falcon                                        | No       |untested|
+| Falkon                                        | No       |Yes     |
 | MyPal                                         | Yes      |N/A     |
 
 ## Guide
@@ -35,6 +35,10 @@ Open Folder button.
 
 Many Distributions have Lightspark in their repositories
 (with the notable exception of Ubuntu/Debian-based ones)
+
+**Falkon**
+1. Install Lightspark as normal. If on Arch, simply install the AUR package.
+2. In Falkon, go to Preferences > Browsing > Web Configuration and enable "Enable Pepper plugin API (PPAPI)".
 
 **Pale Moon**
 Install Lightspark as usual. See here (https://github.com/lightspark/lightspark/issues/775#issuecomment-870985730) if stuck.
