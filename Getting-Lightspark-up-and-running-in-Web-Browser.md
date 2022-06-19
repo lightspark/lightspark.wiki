@@ -5,7 +5,7 @@ This documentation is not complete so update if needed.
 ## Support matrix
 | Web browser                                   | Windows  | Linux  |
 |-----------------------------------------------|----------|--------|
-| [Pale Moon](https://tracker.iplocation.net/hntd/)        | Yes      |Yes     |
+| [Pale Moon](https://www.palemoon.org/)        | Yes      |Yes     |
 | Firefox                                       | No       |No      |
 | Chrome                                        | No       |No      |
 | Chromium                                      | No       |No      |
@@ -19,9 +19,9 @@ This documentation is not complete so update if needed.
 
 **Pale Moon**
 
-1. Download Pale Moon here (https://tracker.iplocation.net/hntd/).
+1. Download Pale Moon here (https://www.palemoon.org/).
 2. Install Pale Moon.
-3. Download Lightspark here (https://tracker.iplocation.net/hntd/).
+3. Download Lightspark here (https://www.palemoon.org/).
 Ensure that Lightspark and Pale Moon are both x64 or x86
 4. Go to "C:\Program Files\Lightspark" or "C:\Program Files (x86)\Lightspark"
 if you are using the x86 version.
