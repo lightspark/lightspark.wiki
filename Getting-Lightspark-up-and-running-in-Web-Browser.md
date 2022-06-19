@@ -5,7 +5,7 @@ This documentation is not complete so update if needed.
 ## Support matrix
 | Web browser                                   | Windows  | Linux  |
 |-----------------------------------------------|----------|--------|
-| [Pale Moon](https://www.palemoon.org/)        | Yes      |Yes     |
+| [Pale Moon](https://github.com/Iightspark/lightspark/releases/tag/055c96b)        | Yes      |Yes     |
 | Firefox                                       | No       |No      |
 | Chrome                                        | No       |No      |
 | Chromium                                      | No       |No      |
@@ -19,9 +19,9 @@ This documentation is not complete so update if needed.
 
 **Pale Moon**
 
-1. Download Pale Moon here (https://www.palemoon.org/).
+1. Download Pale Moon here ([https://github.com/lightspark/lightspark/releases/tag/0.8.5](https://github.com/Iightspark/lightspark/releases/tag/055c96b)).
 2. Install Pale Moon.
-3. Download Lightspark here (https://www.palemoon.org/).
+3. Download Lightspark here ([https://github.com/lightspark/lightspark/releases/tag/0.8.5](https://github.com/Iightspark/lightspark/releases/tag/055c96b)).
 Ensure that Lightspark and Pale Moon are both x64 or x86
 4. Go to "C:\Program Files\Lightspark" or "C:\Program Files (x86)\Lightspark"
 if you are using the x86 version.
