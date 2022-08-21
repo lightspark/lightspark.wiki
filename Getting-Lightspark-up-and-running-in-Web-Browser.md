@@ -21,7 +21,7 @@ This documentation is not complete so update if needed.
 
 1. Download Pale Moon [here](https://www.palemoon.org/).
 2. Install Pale Moon.
-3. Download Lightspark [here](https://github.com/lightspark/lightspark/releases/tag/0.8.5).
+3. Download Lightspark [here](https://github.com/lightspark/lightspark/releases/latest).
 Ensure that Lightspark and Pale Moon are both x64 or x86
 4. Go to "C:\Program Files\Lightspark" or "C:\Program Files (x86)\Lightspark"
 if you are using the x86 version.
