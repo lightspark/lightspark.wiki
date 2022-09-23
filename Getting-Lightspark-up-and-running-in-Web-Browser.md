@@ -3,15 +3,15 @@
 This documentation is not complete so update if needed.
 
 ## Support matrix
-| Web browser                                     | Windows  | Linux  |
-|-------------------------------------------------|----------|--------|
-| [Pale Moon](https://www.palemoon.org/)          | Yes      |Yes     |
-| [Firefox](https://www.mozilla.org/firefox/new/) | No       |No      |
-| [Chrome](https://www.google.com/chrome/)        | No       |No      |
-| [Chromium](https://www.chromium.org/Home/)      | No       |No      |
-| [Waterfox](https://www.waterfox.net/)           | No       |Yes     |
-| [Falkon](https://www.falkon.org/)               | No       |Yes     |
-| [MyPal](https://www.mypal-browser.org/)         | Yes      |N/A     |
+| Web browser                                     | Windows  | Linux   |
+|-------------------------------------------------|----------|---------|
+| [Pale Moon](https://www.palemoon.org/)          | ✅ Yes   | ✅ Yes |
+| [Firefox](https://www.mozilla.org/firefox/new/) | ❌ No    | ❌ No  |
+| [Chrome](https://www.google.com/chrome/)        | ❌ No    | ❌ No  |
+| [Chromium](https://www.chromium.org/Home/)      | ❌ No    | ❌ No  |
+| [Waterfox](https://www.waterfox.net/)           | ❌ No    | ✅ Yes |
+| [Falkon](https://www.falkon.org/)               | ❌ No    | ✅ Yes |
+| [MyPal](https://www.mypal-browser.org/)         | ✅ Yes   | N/A     |
 
 ## Guide
 
