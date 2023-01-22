@@ -3,15 +3,16 @@
 This documentation is not complete so update if needed.
 
 ## Support matrix
-| Web browser                                     | Windows  | Linux   |
-|-------------------------------------------------|----------|---------|
+| Web browser                                     | Windows  | Linux   | Remarks
+|-------------------------------------------------|----------|---------|--------------------------------
 | [Pale Moon](https://www.palemoon.org/)          | ✅ Yes   | ✅ Yes |
 | [Firefox](https://www.mozilla.org/firefox/new/) | ❌ No    | ❌ No  |
 | [Chrome](https://www.google.com/chrome/)        | ❌ No    | ❌ No  |
 | [Chromium](https://www.chromium.org/Home/)      | ❌ No    | ❌ No  |
 | [Waterfox](https://www.waterfox.net/)           | ❌ No    | ✅ Yes |
-| [Falkon](https://www.falkon.org/)               | ❌ No    | ✅ Yes |
+| [Falkon](https://www.falkon.org/)               | ❌ No    | ✅ Yes | doesn't work on version 22.12.1
 | [MyPal](https://www.mypal-browser.org/)         | ✅ Yes   | N/A     |
+| [Otter](https://www.otter-browser.org/)         | not tested | ✅ Yes |
 
 ## Guide
 
@@ -44,4 +45,7 @@ Many Distributions have Lightspark in their repositories
 Install Lightspark as usual. See here (https://github.com/lightspark/lightspark/issues/775#issuecomment-870985730) if stuck.
 
 **Waterfox**
-Archlinux: just install lightspark and waterfox from the AUR
+Archlinux: install lightspark and waterfox from the AUR
+
+**Otter**
+Archlinux: install lightspark and otter from the AUR
